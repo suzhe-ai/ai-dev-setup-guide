@@ -88,3 +88,10 @@
 - X (Twitter): [@TheGodspeaker](https://x.com/TheGodspeaker)
 - Telegram Announcements: [@suzheaichannel](https://t.me/suzheaichannel)
 - Telegram Community: [@suzheaichat](https://t.me/suzheaichat)
+
+
+## Deep-Dive Guides / 专题子文档
+
+- [OpenAI Codex `Reconnecting... 1/5` & Quota Reset Troubleshooting](docs/codex-reconnecting.md)
+- [Google Gemini Activation Pre-Check & Error Fixes](docs/gemini-activation-checklist.md)
+- [Stripe `Card Declined`, Passwordless Top-Up & 2026 Full Comparison Matrix](docs/stripe-and-2026-matrix.md)
