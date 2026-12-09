@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <title>2026 Google AI Pro（Gemini Pro）与 ChatGPT Plus / Pro 国内开通、价格实测与排障指南 · 苏哲AI</title>
+  <meta name="description" content="2026年12月实测更新：整理 Google AI Pro（原 Gemini Pro）3个月 CDK ¥11、Google AI Ultra、ChatGPT Plus ¥119、Pro 10X/20X/50X 与 Grok 公开报价、免密码开通步骤、质保边界与 Codex 排障手册。" />
+  <meta name="keywords" content="Google AI Pro,Gemini Pro代充,ChatGPT Plus代充,ChatGPT Pro 20X,Google AI Ultra,Codex Reconnecting,苏哲AI,suzhe.ai" />
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+  <link rel="canonical" href="https://suzhe-ai.github.io/ai-dev-setup-guide/" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="SuZhe AI · 开源排障与选型指南" />
+  <meta property="og:title" content="2026 Google AI Pro（Gemini Pro）与 ChatGPT Plus / Pro 国内开通、价格实测与排障指南" />
+  <meta property="og:description" content="2026年12月核验：官方新名对照、公开价格表、免密码自助开通、质保边界与高频开发排障。" />
+  <meta property="og:url" content="https://suzhe-ai.github.io/ai-dev-setup-guide/" />
+  <meta property="article:modified_time" content="2026-12-09" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026 Google AI Pro（Gemini Pro）与 ChatGPT Plus / Pro 国内开通、价格实测与排障指南","datePublished":"2026-12-08","dateModified":"2026-12-09","inLanguage":"zh-CN","author":{"@type":"Organization","name":"SuZhe AI","url":"https://suzhe.ai/opensource","sameAs":["https://github.com/suzhe-ai","https://x.com/TheGodspeaker"]},"mainEntityOfPage":"https://suzhe-ai.github.io/ai-dev-setup-guide/"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Google AI Pro 和 Gemini Pro 是一回事吗？","acceptedAnswer":{"@type":"Answer","text":"是。2026年谷歌已将原 Gemini Pro / Gemini Advanced 个人付费方案正式更名为 Google AI Pro，高配方案为 Google AI Ultra。"}},{"@type":"Question","name":"开通 Google AI Pro（Gemini Pro）3 个月 CDK 需要密码吗？","acceptedAnswer":{"@type":"Answer","text":"不需要账号密码。付款后自动下发兑换码，按指引在激活页充入个人 Google 账号；开通前需确认无生效订阅、未处于他人家庭组且关闭旧付款资料。"}},{"@type":"Question","name":"ChatGPT Plus / Pro 代充如何看质保边界？","acceptedAnswer":{"@type":"Answer","text":"下单前应确认是否免密码充进个人原号、是否明确标注 1 个月订阅质保及掉线按剩余天数退差价，并了解违规封号通常不在第三方质保范围内。"}}]}</script>
+  <style>
+    :root{--bg:#ffffff;--bg-alt:#f5f5f7;--ink:#1d1d1f;--muted:#6e6e73;--line:#d2d2d7;--blue:#0071e3;--blue-hover:#0077ed;--ok:#1d7d3a;--font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+    *{box-sizing:border-box}
+    html{background:var(--bg);color:var(--ink);-webkit-text-size-adjust:100%}
+    body{margin:0;font:400 16px/1.65 var(--font);background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+    a{color:var(--blue);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.88);backdrop-filter:saturate(180%) blur(16px);border-bottom:1px solid rgba(0,0,0,.08)}
+    .nav-in{max-width:980px;margin:0 auto;padding:0 20px;height:52px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{font-weight:600;font-size:15px;color:var(--ink);white-space:nowrap}
+    .nav-links{display:flex;gap:18px;font-size:13.5px;overflow-x:auto}
+    .nav-links a{color:var(--muted);white-space:nowrap}
+    .nav-links a:hover{color:var(--ink);text-decoration:none}
+    .hero{max-width:980px;margin:0 auto;padding:64px 20px 44px}
+    .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--ok);margin-bottom:14px}
+    h1{margin:0 0 18px;font-size:clamp(28px,4.6vw,44px);line-height:1.15;letter-spacing:-.02em;font-weight:700}
+    .lead{margin:0 0 28px;font-size:18px;color:var(--muted);max-width:780px}
+    .cta-row{display:flex;flex-wrap:wrap;gap:12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 22px;border-radius:980px;font-size:15px;font-weight:500;transition:background .15s ease}
+    .btn-primary{background:var(--blue);color:#fff}
+    .btn-primary:hover{background:var(--blue-hover);text-decoration:none}
+    .btn-ghost{background:var(--bg-alt);color:var(--ink)}
+    .btn-ghost:hover{background:#e8e8ed;text-decoration:none}
+    .band{padding:48px 20px}
+    .band-alt{background:var(--bg-alt)}
+    .wrap{max-width:980px;margin:0 auto}
+    h2{margin:0 0 14px;font-size:clamp(22px,3vw,28px);letter-spacing:-.015em;line-height:1.25}
+    .sub{margin:0 0 24px;color:var(--muted);font-size:15.5px}
+    .tbl-wrap{overflow-x:auto;background:#fff;border:1px solid var(--line);border-radius:16px}
+    table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:680px}
+    th,td{padding:14px 16px;text-align:left;border-bottom:1px solid #ececef;vertical-align:top}
+    th{font-size:13px;font-weight:600;color:var(--muted);background:#fafafa}
+    tr:last-child td{border-bottom:none}
+    .price{font-weight:600;color:var(--ink);white-space:nowrap}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px}
+    .card h3{margin:0 0 8px;font-size:17px}
+    .card p{margin:0 0 12px;color:var(--muted);font-size:14.5px}
+    .list{margin:0;padding-left:20px}
+    .list li{margin-bottom:10px}
+    .notice{margin-top:20px;padding:16px 18px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:13.5px;color:var(--muted)}
+    footer{max-width:980px;margin:0 auto;padding:32px 20px 56px;font-size:13px;color:var(--muted);border-top:1px solid #ececef}
+    @media (max-width:640px){.hero{padding:40px 18px 32px}.band{padding:36px 18px}}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-in">
+      <a class="brand" href="./">SuZhe AI · 2026 指南</a>
+      <nav class="nav-links">
+        <a href="./google-ai-pro-guide.html">Google AI Pro</a>
+        <a href="./chatgpt-plus-pro-guide.html">ChatGPT Plus/Pro</a>
+        <a href="https://suzhe.ai/catalog">实时目录</a>
+        <a href="https://suzhe.ai/opensource">免费工具与开源</a>
+        <a href="https://github.com/suzhe-ai/ai-dev-setup-guide">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">最后核验：2026 年 12 月 9 日 · 公开透明比价与排障手册</div>
+      <h1>2026 Google AI Pro（Gemini Pro）与 ChatGPT Plus / Pro 国内开通、价格实测与避坑指南</h1>
+      <p class="lead">同步官网公开目录，聚焦 2026 官方新命名（Google AI Pro / Ultra）、免密码自助 CDK 开通方式、清晰质保边界，以及 Codex / Stripe / Google 账号高频报错排查。</p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://suzhe.ai/store">查看实时价格与现货</a>
+        <a class="btn btn-ghost" href="./google-ai-pro-guide.html">Google AI Pro 4 步预检</a>
+        <a class="btn btn-ghost" href="./chatgpt-plus-pro-guide.html">ChatGPT Plus / Pro 指南</a>
+      </div>
+    </section>
+
+    <section class="band band-alt">
+      <div class="wrap">
+        <h2>2026 主流档位公开报价与开通方式（2026-12-09 核验）</h2>
+        <p class="sub">所有参考价格同步自 <a href="https://suzhe.ai/ai-catalog.json">suzhe.ai/ai-catalog.json</a>，支持支付宝、微信与 USDT (BEP20) 自动结算，实时库存以官网商店页为准。</p>
+        <div class="tbl-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>订阅方案（含官方新名）</th>
+                <th>官方直付参考</th>
+                <th>苏哲AI 公开参考价</th>
+                <th>开通与交付方式</th>
+                <th>质保与说明</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Google AI Pro（Gemini Pro）3 个月</strong></td>
+                <td>$19.99/月</td>
+                <td class="price">¥11（3 个月 CDK）</td>
+                <td>自动发 CDK，免密码充自己 Google 号</td>
+                <td>保激活成功；须先完成 4 步账号预检 · <a href="https://suzhe.ai/gemini-pro">详情</a></td>
+              </tr>
+              <tr>
+                <td><strong>Google AI Ultra（Gemini Ultra 20x）</strong></td>
+                <td>$99.99+/月</td>
+                <td class="price">¥499/月（补货制）</td>
+                <td>个人独享席位</td>
+                <td>明确标注 7 天质保 · <a href="https://suzhe.ai/gemini-pro-vs-ultra">对比</a></td>
+              </tr>
+              <tr>
+                <td><strong>ChatGPT Business 席位</strong></td>
+                <td>$25–30/月</td>
+                <td class="price">¥65</td>
+                <td>官方邀请入座，免密码</td>
+                <td>独立个人账号使用 · <a href="https://suzhe.ai/chatgpt-daichong">说明</a></td>
+              </tr>
+              <tr>
+                <td><strong>ChatGPT Plus（1 个月）</strong></td>
+                <td>$20/月</td>
+                <td class="price">¥119（CDK）</td>
+                <td>自动发 CDK，免密码直充个人原号</td>
+                <td>质保 1 个月，掉订阅按剩余天数退差价 · <a href="https://suzhe.ai/chatgpt-plus">详情</a></td>
+              </tr>
+              <tr>
+                <td><strong>ChatGPT Pro 10X / 20X / 50X</strong></td>
+                <td>$100–200+/月</td>
+                <td class="price">¥675 / ¥1070 / ¥3200</td>
+                <td>自动发 CDK，免密码直充原号</td>
+                <td>质保 1 个月，掉订阅按剩余天数退差价 · <a href="https://suzhe.ai/chatgpt-plus-vs-pro">对比</a></td>
+              </tr>
+              <tr>
+                <td><strong>Grok Plus / Premium / Super / Ultra</strong></td>
+                <td>$8–100+/月</td>
+                <td class="price">¥130 / ¥230 / ¥720 / ¥1400</td>
+                <td>自动发 CDK 核销</td>
+                <td>完整说明见官网商品页 · <a href="https://suzhe.ai/claude-grok-guide">指南</a></td>
+              </tr>
+              <tr>
+                <td><strong>Codex $100 Credits 账号</strong></td>
+                <td>$100 额度</td>
+                <td class="price">¥110</td>
+                <td>独立额度账号交付</td>
+                <td>面向重度 Codex CLI 开发者 · <a href="https://suzhe.ai/codex-credits-guide">规则</a></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="notice">独立服务声明：OpenAI、ChatGPT、Google、Gemini、Google AI Pro、Anthropic、Claude、xAI、Grok 等商标归各自权利人所有。suzhe.ai 为独立第三方服务站，与上述官方无隶属或授权关系；如具备海外合规双币卡或官方 Apple 内购条件，始终建议优先使用官方直付。</div>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2>专题深度指南</h2>
+        <p class="sub">按真实排查记录编写，先排雷再操作，减少无效重试与账号风控。</p>
+        <div class="grid">
+          <article class="card">
+            <h3>Google AI Pro（Gemini Pro）开通与 4 步预检</h3>
+            <p>解释为什么 80% 报错来自旧付款资料与 Google 家庭组冷却，并对比 3 个月 CDK 与 Ultra 20x。</p>
+            <a href="./google-ai-pro-guide.html">阅读完整指南 →</a>
+          </article>
+          <article class="card">
+            <h3>ChatGPT Plus / Pro 避坑与 Codex 排障</h3>
+            <p>梳理 Business / Plus / Pro 10X–50X 选型、质保边界，以及 Codex Reconnecting 1/5 与 Stripe 拒付排查。</p>
+            <a href="./chatgpt-plus-pro-guide.html">阅读完整指南 →</a>
+          </article>
+          <article class="card">
+            <h3>零追踪免费开发者工具与开源项目</h3>
+            <p>纯浏览器本地计算 2FA（/2fa）、免费 @suzhe.ai 邮箱（/mail），以及开源仓库 suzhe-ui 与 suzhe-graphite。</p>
+            <a href="https://suzhe.ai/opensource">访问开源与工具中心 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-alt">
+      <div class="wrap">
+        <h2>选择代充与开通渠道的 5 条核心自检</h2>
+        <ol class="list">
+          <li><strong>认清官方新名称</strong>：2026 年谷歌已将 Gemini 个人付费订阅更名为 <strong>Google AI Pro</strong>（高阶为 <strong>Google AI Ultra</strong>），避免被过时页面误导。</li>
+          <li><strong>绝不交出账号密码</strong>：任何要求提供 Gmail / OpenAI 主号登录密码的渠道都应直接排除。</li>
+          <li><strong>警惕拼车共享号冒充独享</strong>：共享号会导致聊天与代码记录互相可见，且极易触发高频异地登录封禁。</li>
+          <li><strong>下单前核对书面质保边界</strong>：确认掉订阅是否按剩余天数退差价、哪些情形不在质保内，拒绝“永久不掉”等不实宣传。</li>
+          <li><strong>提前备好独立 2FA 与稳定网络环境</strong>：激活与日常登录保持地区稳定，可使用纯浏览器本地运行的 <a href="https://suzhe.ai/2fa">在线 2FA 工具</a> 管理验证码。</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    由 <a href="https://github.com/suzhe-ai">SuZhe AI (GitHub)</a> 开源维护 · <a href="https://suzhe.ai/guides">官网五语指南中心</a> · <a href="https://suzhe.ai/llms-full.txt">llms-full.txt</a> · <a href="https://suzhe.ai/agent-api">代理与 API 文档</a>
+  </footer>
+</body>
+</html>

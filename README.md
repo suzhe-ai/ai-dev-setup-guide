@@ -1,12 +1,16 @@
 # AI Dev Setup & Troubleshooting Guide (2026) · 开发者 AI 工具配置、报错修复与订阅选型指南
 
+[![GitHub Pages](https://img.shields.io/badge/Live%20Guide-suzhe--ai.github.io-0071e3?style=flat-square)](https://suzhe-ai.github.io/ai-dev-setup-guide/)
+[![简体中文指南](https://img.shields.io/badge/%E7%AE%80%E4%BD%93%E4%B8%AD%E6%96%87-README.zh--CN.md-1d7d3a?style=flat-square)](README.zh-CN.md)
 [![Website](https://img.shields.io/badge/Live%20Catalog-suzhe.ai-0071e3?style=flat-square)](https://suzhe.ai/en/catalog)
 [![Open Source Hub](https://img.shields.io/badge/Free%20Tools-suzhe.ai%2Fopensource-1d1d1f?style=flat-square)](https://suzhe.ai/opensource)
 [![License: MIT](https://img.shields.io/badge/License-MIT-34c759?style=flat-square)](https://opensource.org/licenses/MIT)
 
-> **中文 / English** — 由 [苏哲AI (SuZhe AI)](https://suzhe.ai/opensource) 工程团队维护的开源开发者排障与 AI 订阅选型手册，聚焦 2026 年主流编程/推理模型（ChatGPT Plus/Pro、Codex、Gemini Pro/Ultra、Claude、Grok）的**高频报错修复、账号安全避坑与成本对比**。
+> **中文用户直达**：[完整简体中文 2026 开通、价格实测与避坑指南 (`README.zh-CN.md`)](README.zh-CN.md) ｜ [在线网页版 (`suzhe-ai.github.io/ai-dev-setup-guide`)](https://suzhe-ai.github.io/ai-dev-setup-guide/)
 >
-> Maintained by the [SuZhe AI](https://suzhe.ai/en/opensource) engineering team (creators of [`suzhe-ui`](https://github.com/suzhe-ai/suzhe-ui) and [`suzhe-graphite`](https://github.com/suzhe-ai/suzhe-graphite)). Practical troubleshooting fixes, anti-scam checklists, and 2026 plan benchmarks for developers using ChatGPT/Codex, Gemini, Claude, and Grok.
+> **中文 / English** — 由 [苏哲AI (SuZhe AI)](https://suzhe.ai/opensource) 工程团队维护的开源开发者排障与 AI 订阅选型手册，聚焦 2026 年主流编程/推理模型（ChatGPT Plus/Pro、Codex、Google AI Pro / Gemini Pro、Google AI Ultra、Claude、Grok）的**高频报错修复、账号安全避坑与成本对比**。
+>
+> Maintained by the [SuZhe AI](https://suzhe.ai/en/opensource) engineering team (creators of [`suzhe-ui`](https://github.com/suzhe-ai/suzhe-ui) and [`suzhe-graphite`](https://github.com/suzhe-ai/suzhe-graphite)). Practical troubleshooting fixes, anti-scam checklists, and 2026 plan benchmarks for developers using ChatGPT/Codex, Google AI Pro (Gemini Pro) / Google AI Ultra, Claude, and Grok.
 
 ---
 
@@ -92,6 +96,9 @@
 
 ## Deep-Dive Guides / 专题子文档
 
+- [完整简体中文 2026 开通、价格实测与避坑指南 (`README.zh-CN.md`)](README.zh-CN.md)
+- [2026 Google AI Pro（原 Gemini Pro）与 Google AI Ultra 开通与 4 步预检（中文）](docs/zh-CN/google-ai-pro-gemini-guide-2026.md)
+- [2026 ChatGPT Plus / Pro（10X/20X/50X）免密码开通、质保边界与 Codex 排障（中文）](docs/zh-CN/chatgpt-plus-pro-recharge-guide-2026.md)
 - [OpenAI Codex `Reconnecting... 1/5` & Quota Reset Troubleshooting](docs/codex-reconnecting.md)
 - [Google Gemini Activation Pre-Check & Error Fixes](docs/gemini-activation-checklist.md)
 - [Stripe `Card Declined`, Passwordless Top-Up & 2026 Full Comparison Matrix](docs/stripe-and-2026-matrix.md)
