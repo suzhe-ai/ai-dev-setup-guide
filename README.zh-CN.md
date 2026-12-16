@@ -19,7 +19,7 @@
 | **ChatGPT Pro 10X / 20X / 50X** | `$100–200+/月` | **¥675 / ¥1070 / ¥3200** | 自动发 CDK，激活页免密码直充原号 | 质保 1 个月，掉订阅按剩余天数退差价 | [Plus vs Pro 对比](https://suzhe.ai/chatgpt-plus-vs-pro) |
 | **Grok Plus / Premium / Super / Ultra** | `$8–100+/月` | **¥130 / ¥230 / ¥720 / ¥1400** | 自动发 CDK 核销 | 官网商品页明示 | [Claude / Grok 指南](https://suzhe.ai/claude-grok-guide) |
 | **Codex $100 Credits 账号** | `$100` 额度 | **¥110** | 独立额度账号交付 | 详见商品页 | [Codex 额度指南](https://suzhe.ai/codex-credits-guide) |
-| **Muse AI 1B Tokens / 邀请助力** | — | **¥9 / ¥1.79** | 独立号 / 自助助力 CDK | 详见商品页 | [Muse AI 指南](https://suzhe.ai/muse-ai) |
+| **Muse AI 1B Tokens / 邀请助力** | — | **¥9 / ¥0.49（助力现货）** | 独立号 / 自助助力 CDK | 详见商品页 | [Muse AI 指南](https://suzhe.ai/muse-ai) |
 
 > 以上价格均同步自公开机器可读目录 [`https://suzhe.ai/ai-catalog.json`](https://suzhe.ai/ai-catalog.json)（支持支付宝、微信与全球 USDT BEP20 自动结算，免注册直接查单）。
 
@@ -38,6 +38,7 @@
 
 ## 三、专题深入文档
 
+- [2026-12 GPT-6.3 Astra、Meet Skydive、ChatGPT/Codex 合并共用池与 Dotmail 实战指南（HTML）](https://suzhe-ai.github.io/ai-dev-setup-guide/gpt-6-3-astra-skydive-guide.html) · [官网专题](https://suzhe.ai/gpt-6-3-astra) · [Skydive](https://suzhe.ai/chatgpt-skydive) · [共用池预算](https://suzhe.ai/chatgpt-codex-shared-pool) · [Dotmail](https://suzhe.ai/chatgpt-dotmail)
 - [2026 Google AI Pro（Gemini Pro）与 Google AI Ultra 国内开通、4 步预检与价格对比](docs/zh-CN/google-ai-pro-gemini-guide-2026.md)
 - [2026 ChatGPT Plus / Pro（10X/20X/50X）免密码开通、质保边界与 Codex 排障](docs/zh-CN/chatgpt-plus-pro-recharge-guide-2026.md)
 - [OpenAI Codex `Reconnecting... 1/5` & Quota Troubleshooting (EN)](docs/codex-reconnecting.md)
@@ -50,6 +51,7 @@
 
 - **[`suzhe-ai/suzhe-ui`](https://github.com/suzhe-ai/suzhe-ui)**（Apache-2.0）— 苹果风极简网页设计 Claude Skill，定义商业/编辑双版式与全端性能约束。
 - **[`suzhe-ai/suzhe-graphite`](https://github.com/suzhe-ai/suzhe-graphite)**（Apache-2.0）— Google Antigravity 暗色主题与渲染性能优化补丁。
+- **[`suzhe-ai/suzhe-graphite-codex`](https://github.com/suzhe-ai/suzhe-graphite-codex)**（Apache-2.0）— OpenAI Codex Desktop 中性石墨灰视觉层、ClearType 字体调优与 +59% 滚动帧率优化。
 - **[在线本地 2FA (`suzhe.ai/2fa`)](https://suzhe.ai/2fa)** — 纯浏览器 Web Crypto 本地计算 RFC 6238 6 位动态码，密钥不上传。
 - **[免费 `@suzhe.ai` 邮箱 (`suzhe.ai/mail`)](https://suzhe.ai/mail)** — 快速接收测试注册验证码。
 - **[代理批发与 REST API (`suzhe.ai/agent-api`)](https://suzhe.ai/agent-api)** — 永久代理 ¥29.99，支持带 `request_id` 幂等防重的自动化对接。

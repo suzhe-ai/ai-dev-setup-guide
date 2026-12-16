@@ -11,8 +11,8 @@
   <meta property="og:type" content="article" />
   <meta property="og:title" content="2026 ChatGPT Plus / Pro（10X / 20X / 50X）免密码开通、质保边界与 Codex 排障" />
   <meta property="og:url" content="https://suzhe-ai.github.io/ai-dev-setup-guide/chatgpt-plus-pro-guide.html" />
-  <meta property="article:modified_time" content="2026-12-09" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026 ChatGPT Plus / Pro（10X / 20X / 50X）免密码开通、质保边界与 Codex 排障","datePublished":"2026-12-09","dateModified":"2026-12-09","inLanguage":"zh-CN","author":{"@type":"Organization","name":"SuZhe AI","url":"https://suzhe.ai/chatgpt-daichong"},"mainEntityOfPage":"https://suzhe-ai.github.io/ai-dev-setup-guide/chatgpt-plus-pro-guide.html"}</script>
+  <meta property="article:modified_time" content="2026-12-16" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026 ChatGPT Plus / Pro（10X / 20X / 50X）免密码开通、质保边界与 Codex 排障","datePublished":"2026-12-09","dateModified":"2026-12-16","inLanguage":"zh-CN","author":{"@type":"Organization","name":"SuZhe AI","url":"https://suzhe.ai/chatgpt-daichong"},"mainEntityOfPage":"https://suzhe-ai.github.io/ai-dev-setup-guide/chatgpt-plus-pro-guide.html"}</script>
   <style>
     :root{--bg:#ffffff;--bg-alt:#f5f5f7;--ink:#1d1d1f;--muted:#6e6e73;--line:#d2d2d7;--blue:#0071e3;--font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","PingFang SC","Microsoft YaHei",sans-serif}
     *{box-sizing:border-box}
@@ -47,6 +47,7 @@
     <div class="nav-in">
       <a class="brand" href="./">← 返回 2026 总指南</a>
       <nav class="nav-links">
+        <a href="./gpt-6-3-astra-skydive-guide.html">GPT-6.3 Astra &amp; 共用池</a>
         <a href="./google-ai-pro-guide.html">Google AI Pro 指南</a>
         <a href="https://suzhe.ai/chatgpt-daichong">官网专题</a>
       </nav>
@@ -54,24 +55,28 @@
   </header>
 
   <main>
-    <div class="meta">最后核验：2026 年 12 月 9 日 · 分类：ChatGPT 订阅与 Codex 排障</div>
+    <div class="meta">最后核验：2026 年 12 月 16 日 · 分类：ChatGPT 订阅与 Codex 排障</div>
     <h1>2026 ChatGPT Plus / Pro（10X / 20X / 50X）免密码开通、质保边界与 Codex 排障</h1>
-    <p>面向长期使用 ChatGPT 与 Codex 的中文开发者，集中整理 2026 年各档位公开价、免密码直充个人原号流程、透明售后条款，以及 Stripe 拒付与 Codex 断连排障路径。</p>
+    <p>面向长期使用 ChatGPT 与 Codex 的中文开发者，集中整理 2026 年各档位公开价、免密码直充个人原号流程、透明售后条款，以及 12 月最新 <strong>GPT-6.3 Astra / Meet Skydive / ChatGPT 与 Codex 合并共用池</strong> 预算与排障路径。</p>
 
-    <h2>一、ChatGPT 各档位公开价格对照（2026-12-09 核验）</h2>
+    <h2>一、ChatGPT 各档位公开价格对照（2026-12-16 核验）</h2>
     <div class="tbl-wrap">
       <table>
         <thead>
           <tr><th>档位</th><th>官方参考</th><th>苏哲AI 公开参考价</th><th>交付方式与售后边界</th></tr>
         </thead>
         <tbody>
-          <tr><td>ChatGPT Business 席位</td><td>$25–30/月</td><td><strong>¥65</strong></td><td>免密码官方发邀入座，独立账号</td></tr>
-          <tr><td>ChatGPT Plus（1 个月）</td><td>$20/月</td><td><strong>¥119（CDK）</strong></td><td>自动发 CDK 充进原号；质保 1 个月，掉订阅按天退差价</td></tr>
-          <tr><td>ChatGPT Pro 10X</td><td>$100/月级</td><td><strong>¥675（CDK）</strong></td><td>免密码充进原号；质保 1 个月，掉订阅按天退差价</td></tr>
-          <tr><td>ChatGPT Pro 20X</td><td>$200/月</td><td><strong>¥1070（CDK）</strong></td><td>重度 Codex 与深度推理首选；质保 1 个月</td></tr>
-          <tr><td>ChatGPT Pro 50X</td><td>—</td><td><strong>¥3200（CDK）</strong></td><td>超重度高频算力档位；质保 1 个月</td></tr>
+          <tr><td>ChatGPT Business 席位</td><td>$25–30/月</td><td><strong>¥65</strong>（补货中）</td><td>免密码官方发邀入座，独立账号</td></tr>
+          <tr><td>ChatGPT Plus（1 个月）</td><td>$20/月</td><td><strong>¥119（CDK · 现货）</strong></td><td>自动发 CDK 充进原号；含 GPT-6.3 Astra 与 Dotmail，质保 1 个月</td></tr>
+          <tr><td>ChatGPT Pro 10X</td><td>$100/月级</td><td><strong>¥675（CDK · 现货）</strong></td><td>免密码充进原号；适配 Codex 持久模式与 Skydive（支持区），质保 1 个月</td></tr>
+          <tr><td>ChatGPT Pro 20X</td><td>$200/月</td><td><strong>¥1,070（CDK · 现货）</strong></td><td>重度 Codex 持久模式与高频多模态研发首选；质保 1 个月</td></tr>
+          <tr><td>ChatGPT Pro 50X</td><td>—</td><td><strong>¥3,200（CDK · 现货）</strong></td><td>超重度高频算力档位；质保 1 个月</td></tr>
         </tbody>
       </table>
+    </div>
+
+    <div class="box">
+      <strong>2026 年 12 月重要变动速览：</strong>12 月 14 日起 ChatGPT 推理、生图、语音、Work、Codex 与 Meet Skydive 合并使用统一 Token 池（标准 Instant 文本对话仍不限量），12 月 15 日专属邮箱 <code>@dotmail.com</code> 已下放至 Plus。完整 <code>.codexignore</code> 与共用池预算实操见 <a href="./gpt-6-3-astra-skydive-guide.html">GPT-6.3 Astra、Skydive 与合并共用池 12 月实战指南 →</a>
     </div>
 
     <h2>二、高频开发报错快速定位</h2>

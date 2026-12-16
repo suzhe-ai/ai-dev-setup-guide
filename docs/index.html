@@ -4,18 +4,18 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
   <meta name="msvalidate.01" content="AF6DAA3E4FF143AD957E57E4B949A0F9" />
-  <title>2026 Google AI Pro（Gemini Pro）与 ChatGPT Plus / Pro 国内开通、价格实测与排障指南 · 苏哲AI</title>
-  <meta name="description" content="2026年12月实测更新：整理 Google AI Pro（原 Gemini Pro）3个月 CDK ¥11、Google AI Ultra、ChatGPT Plus ¥119、Pro 10X/20X/50X 与 Grok 公开报价、免密码开通步骤、质保边界与 Codex 排障手册。" />
-  <meta name="keywords" content="Google AI Pro,Gemini Pro代充,ChatGPT Plus代充,ChatGPT Pro 20X,Google AI Ultra,Codex Reconnecting,苏哲AI,suzhe.ai" />
+  <title>2026-12 GPT-6.3 Astra、Meet Skydive、Google AI Pro 与 ChatGPT Plus / Pro 开通与排障指南 · 苏哲AI</title>
+  <meta name="description" content="2026年12月16日实测更新：整理 GPT-6.3 Astra / Meet Skydive / ChatGPT 与 Codex 合并共用池与 Dotmail 实战，以及 ChatGPT Plus ¥119、Pro 10X ¥675 / 20X ¥1070 / 50X ¥3200、Grok 与 Google AI Pro 公开报价与免密码开通步骤。" />
+  <meta name="keywords" content="GPT-6.3 Astra,Meet Skydive,ChatGPT Codex 共用池,Dotmail,Google AI Pro,ChatGPT Plus代充,ChatGPT Pro 20X,Codex Reconnecting,苏哲AI,suzhe.ai" />
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
   <link rel="canonical" href="https://suzhe-ai.github.io/ai-dev-setup-guide/" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="SuZhe AI · 开源排障与选型指南" />
-  <meta property="og:title" content="2026 Google AI Pro（Gemini Pro）与 ChatGPT Plus / Pro 国内开通、价格实测与排障指南" />
-  <meta property="og:description" content="2026年12月核验：官方新名对照、公开价格表、免密码自助开通、质保边界与高频开发排障。" />
+  <meta property="og:title" content="2026-12 GPT-6.3 Astra、Skydive、Google AI Pro 与 ChatGPT Plus / Pro 开通与排障指南" />
+  <meta property="og:description" content="2026年12月16日核验：GPT-6.3 Astra / Skydive / 共用池预算、公开价格表、免密码自助开通与高频开发排障。" />
   <meta property="og:url" content="https://suzhe-ai.github.io/ai-dev-setup-guide/" />
-  <meta property="article:modified_time" content="2026-12-09" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026 Google AI Pro（Gemini Pro）与 ChatGPT Plus / Pro 国内开通、价格实测与排障指南","datePublished":"2026-12-08","dateModified":"2026-12-09","inLanguage":"zh-CN","author":{"@type":"Organization","name":"SuZhe AI","url":"https://suzhe.ai/opensource","sameAs":["https://github.com/suzhe-ai","https://x.com/TheGodspeaker"]},"mainEntityOfPage":"https://suzhe-ai.github.io/ai-dev-setup-guide/"}</script>
+  <meta property="article:modified_time" content="2026-12-16" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-12 GPT-6.3 Astra、Meet Skydive、Google AI Pro 与 ChatGPT Plus / Pro 开通与排障指南","datePublished":"2026-12-08","dateModified":"2026-12-16","inLanguage":"zh-CN","author":{"@type":"Organization","name":"SuZhe AI","url":"https://suzhe.ai/opensource","sameAs":["https://github.com/suzhe-ai","https://x.com/TheGodspeaker"]},"mainEntityOfPage":"https://suzhe-ai.github.io/ai-dev-setup-guide/"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Google AI Pro 和 Gemini Pro 是一回事吗？","acceptedAnswer":{"@type":"Answer","text":"是。2026年谷歌已将原 Gemini Pro / Gemini Advanced 个人付费方案正式更名为 Google AI Pro，高配方案为 Google AI Ultra。"}},{"@type":"Question","name":"开通 Google AI Pro（Gemini Pro）3 个月 CDK 需要密码吗？","acceptedAnswer":{"@type":"Answer","text":"不需要账号密码。付款后自动下发兑换码，按指引在激活页充入个人 Google 账号；开通前需确认无生效订阅、未处于他人家庭组且关闭旧付款资料。"}},{"@type":"Question","name":"ChatGPT Plus / Pro 代充如何看质保边界？","acceptedAnswer":{"@type":"Answer","text":"下单前应确认是否免密码充进个人原号、是否明确标注 1 个月订阅质保及掉线按剩余天数退差价，并了解违规封号通常不在第三方质保范围内。"}}]}</script>
   <style>
     :root{--bg:#ffffff;--bg-alt:#f5f5f7;--ink:#1d1d1f;--muted:#6e6e73;--line:#d2d2d7;--blue:#0071e3;--blue-hover:#0077ed;--ok:#1d7d3a;--font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
@@ -32,7 +32,7 @@
     .nav-links a:hover{color:var(--ink);text-decoration:none}
     .hero{max-width:980px;margin:0 auto;padding:64px 20px 44px}
     .eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--ok);margin-bottom:14px}
-    h1{margin:0 0 18px;font-size:clamp(28px,4.6vw,44px);line-height:1.15;letter-spacing:-.02em;font-weight:700}
+    h1{margin:0 0 18px;font-size:clamp(28px,4.6vw,44px);line-height:1.15;letter-spacing:-.02em;font-weight:700;text-wrap:balance}
     .lead{margin:0 0 28px;font-size:18px;color:var(--muted);max-width:780px}
     .cta-row{display:flex;flex-wrap:wrap;gap:12px}
     .btn{display:inline-flex;align-items:center;justify-content:center;padding:11px 22px;border-radius:980px;font-size:15px;font-weight:500;transition:background .15s ease}
@@ -67,30 +67,31 @@
     <div class="nav-in">
       <a class="brand" href="./">SuZhe AI · 2026 指南</a>
       <nav class="nav-links">
+        <a href="./gpt-6-3-astra-skydive-guide.html">GPT-6.3 Astra</a>
+        <a href="./chatgpt-plus-pro-guide.html">Plus/Pro</a>
         <a href="./google-ai-pro-guide.html">Google AI Pro</a>
-        <a href="./chatgpt-plus-pro-guide.html">ChatGPT Plus/Pro</a>
         <a href="https://suzhe.ai/catalog">实时目录</a>
         <a href="https://suzhe.ai/opensource">免费工具与开源</a>
-        <a href="https://github.com/suzhe-ai/ai-dev-setup-guide">GitHub</a>
       </nav>
     </div>
   </header>
 
   <main>
     <section class="hero">
-      <div class="eyebrow">最后核验：2026 年 12 月 9 日 · 公开透明比价与排障手册</div>
-      <h1>2026 Google AI Pro（Gemini Pro）与 ChatGPT Plus / Pro 国内开通、价格实测与避坑指南</h1>
-      <p class="lead">同步官网公开目录，聚焦 2026 官方新命名（Google AI Pro / Ultra）、免密码自助 CDK 开通方式、清晰质保边界，以及 Codex / Stripe / Google 账号高频报错排查。</p>
+      <div class="eyebrow">最后核验：2026 年 12 月 16 日 · 新增 GPT-6.3 Astra / Skydive / 共用池指南</div>
+      <h1>2026 GPT-6.3 Astra、Google AI Pro 与 ChatGPT 开通排障指南</h1>
+      <p class="lead">同步官网公开目录，聚焦 12 月最新 <strong>GPT-6.3 Astra / Meet Skydive / ChatGPT 与 Codex 合并共用池 / Dotmail</strong> 预算实战、免密码自助 CDK 开通方式、清晰质保边界，以及 Codex / Stripe / Google 账号高频报错排查。</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="https://suzhe.ai/store">查看实时价格与现货</a>
-        <a class="btn btn-ghost" href="./google-ai-pro-guide.html">Google AI Pro 4 步预检</a>
+        <a class="btn btn-primary" href="./gpt-6-3-astra-skydive-guide.html">GPT-6.3 Astra &amp; 共用池指南</a>
+        <a class="btn btn-ghost" href="https://suzhe.ai/store">查看实时价格与现货</a>
         <a class="btn btn-ghost" href="./chatgpt-plus-pro-guide.html">ChatGPT Plus / Pro 指南</a>
+        <a class="btn btn-ghost" href="./google-ai-pro-guide.html">Google AI Pro 4 步预检</a>
       </div>
     </section>
 
     <section class="band band-alt">
       <div class="wrap">
-        <h2>2026 主流档位公开报价与开通方式（2026-12-09 核验）</h2>
+        <h2>2026 主流档位公开报价与开通方式（2026-12-16 核验）</h2>
         <p class="sub">所有参考价格同步自 <a href="https://suzhe.ai/ai-catalog.json">suzhe.ai/ai-catalog.json</a>，支持支付宝、微信与 USDT (BEP20) 自动结算，实时库存以官网商店页为准。</p>
         <div class="tbl-wrap">
           <table>
@@ -105,53 +106,46 @@
             </thead>
             <tbody>
               <tr>
-                <td><strong>Google AI Pro（Gemini Pro）3 个月</strong></td>
-                <td>$19.99/月</td>
-                <td class="price">¥11（3 个月 CDK）</td>
-                <td>自动发 CDK，免密码充自己 Google 号</td>
-                <td>保激活成功；须先完成 4 步账号预检 · <a href="https://suzhe.ai/gemini-pro">详情</a></td>
-              </tr>
-              <tr>
-                <td><strong>Google AI Ultra（Gemini Ultra 20x）</strong></td>
-                <td>$99.99+/月</td>
-                <td class="price">¥499/月（补货制）</td>
-                <td>个人独享席位</td>
-                <td>明确标注 7 天质保 · <a href="https://suzhe.ai/gemini-pro-vs-ultra">对比</a></td>
-              </tr>
-              <tr>
-                <td><strong>ChatGPT Business 席位</strong></td>
-                <td>$25–30/月</td>
-                <td class="price">¥65</td>
-                <td>官方邀请入座，免密码</td>
-                <td>独立个人账号使用 · <a href="https://suzhe.ai/chatgpt-daichong">说明</a></td>
-              </tr>
-              <tr>
                 <td><strong>ChatGPT Plus（1 个月）</strong></td>
                 <td>$20/月</td>
-                <td class="price">¥119（CDK）</td>
+                <td class="price">¥119（CDK · 现货）</td>
                 <td>自动发 CDK，免密码直充个人原号</td>
-                <td>质保 1 个月，掉订阅按剩余天数退差价 · <a href="https://suzhe.ai/chatgpt-plus">详情</a></td>
+                <td>含 GPT-6.3 Astra 与 Dotmail，质保 1 个月 · <a href="https://suzhe.ai/chatgpt-plus">详情</a></td>
               </tr>
               <tr>
                 <td><strong>ChatGPT Pro 10X / 20X / 50X</strong></td>
                 <td>$100–200+/月</td>
-                <td class="price">¥675 / ¥1070 / ¥3200</td>
+                <td class="price">¥675 / ¥1,070 / ¥3,200（现货）</td>
                 <td>自动发 CDK，免密码直充原号</td>
-                <td>质保 1 个月，掉订阅按剩余天数退差价 · <a href="https://suzhe.ai/chatgpt-plus-vs-pro">对比</a></td>
+                <td>适配 Codex 持久模式与 Skydive（支持区），质保 1 个月 · <a href="https://suzhe.ai/chatgpt-plus-vs-pro">对比</a></td>
               </tr>
               <tr>
                 <td><strong>Grok Plus / Premium / Super / Ultra</strong></td>
                 <td>$8–100+/月</td>
-                <td class="price">¥130 / ¥230 / ¥720 / ¥1400</td>
+                <td class="price">¥130 / ¥230 / ¥720 / ¥1,400（现货）</td>
                 <td>自动发 CDK 核销</td>
                 <td>完整说明见官网商品页 · <a href="https://suzhe.ai/claude-grok-guide">指南</a></td>
               </tr>
               <tr>
-                <td><strong>Codex $100 Credits 账号</strong></td>
-                <td>$100 额度</td>
-                <td class="price">¥110</td>
-                <td>独立额度账号交付</td>
-                <td>面向重度 Codex CLI 开发者 · <a href="https://suzhe.ai/codex-credits-guide">规则</a></td>
+                <td><strong>ChatGPT Business 席位</strong></td>
+                <td>$25–30/月</td>
+                <td class="price">¥65（补货中）</td>
+                <td>官方邮箱邀请入座，免密码</td>
+                <td>独立个人账号使用，以商店实时库存为准 · <a href="https://suzhe.ai/chatgpt-daichong">说明</a></td>
+              </tr>
+              <tr>
+                <td><strong>Google AI Pro（Gemini Pro）3 个月</strong></td>
+                <td>$19.99/月</td>
+                <td class="price">¥11（补货中）</td>
+                <td>自动发 CDK，免密码充自己 Google 号</td>
+                <td>保激活成功；须先完成 4 步账号预检 · <a href="https://suzhe.ai/gemini-pro">详情</a></td>
+              </tr>
+              <tr>
+                <td><strong>Muse 邀请助力 / 1B Tokens</strong></td>
+                <td>—</td>
+                <td class="price">¥0.49（助力现货） / ¥9</td>
+                <td>自助 CDK 核销 / 独立账号</td>
+                <td>实时状态见官网 · <a href="https://suzhe.ai/muse-ai">指南</a></td>
               </tr>
             </tbody>
           </table>
@@ -166,9 +160,9 @@
         <p class="sub">按真实排查记录编写，先排雷再操作，减少无效重试与账号风控。</p>
         <div class="grid">
           <article class="card">
-            <h3>Google AI Pro（Gemini Pro）开通与 4 步预检</h3>
-            <p>解释为什么 80% 报错来自旧付款资料与 Google 家庭组冷却，并对比 3 个月 CDK 与 Ultra 20x。</p>
-            <a href="./google-ai-pro-guide.html">阅读完整指南 →</a>
+            <h3>GPT-6.3 Astra、Skydive 与合并共用池指南（12 月新增）</h3>
+            <p>拆解 Terminal-Bench 4.1 67.3%、Codex 持久模式 <code>.codexignore</code> 预算护栏、macOS Skydive 与 Dotmail 配置。</p>
+            <a href="./gpt-6-3-astra-skydive-guide.html">阅读 12 月完整指南 →</a>
           </article>
           <article class="card">
             <h3>ChatGPT Plus / Pro 避坑与 Codex 排障</h3>
@@ -176,8 +170,13 @@
             <a href="./chatgpt-plus-pro-guide.html">阅读完整指南 →</a>
           </article>
           <article class="card">
+            <h3>Google AI Pro（Gemini Pro）开通与 4 步预检</h3>
+            <p>解释为什么 80% 报错来自旧付款资料与 Google 家庭组冷却，并对比 3 个月 CDK 与 Ultra 20x。</p>
+            <a href="./google-ai-pro-guide.html">阅读完整指南 →</a>
+          </article>
+          <article class="card">
             <h3>零追踪免费开发者工具与开源项目</h3>
-            <p>纯浏览器本地计算 2FA（/2fa）、免费 @suzhe.ai 邮箱（/mail），以及开源仓库 suzhe-ui 与 suzhe-graphite。</p>
+            <p>纯浏览器本地计算 2FA（/2fa）、免费 @suzhe.ai 邮箱（/mail），以及开源仓库 suzhe-ui、suzhe-graphite 与 suzhe-graphite-codex。</p>
             <a href="https://suzhe.ai/opensource">访问开源与工具中心 →</a>
           </article>
         </div>

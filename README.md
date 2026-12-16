@@ -69,6 +69,7 @@
 
 - **[`suzhe-ai/suzhe-ui`](https://github.com/suzhe-ai/suzhe-ui)** — 将 `suzhe.ai` 实战打磨的极简网页设计方法封装为开源 Claude Skill（极简层级、拒绝视觉拥挤、全端流畅）。
 - **[`suzhe-ai/suzhe-graphite`](https://github.com/suzhe-ai/suzhe-graphite)** — Google Antigravity 暗色界面增强层与实测渲染性能优化。
+- **[`suzhe-ai/suzhe-graphite-codex`](https://github.com/suzhe-ai/suzhe-graphite-codex)** — OpenAI Codex Desktop 中性石墨灰主题、ClearType 字体调优与 +59% 滚动帧率优化（Apache-2.0）。
 - **[在线 2FA 验证码工具 (`suzhe.ai/2fa`)](https://suzhe.ai/2fa)** — 纯浏览器本地计算 TOTP 6 位动态码，打开即用。
 - **[免费 `@suzhe.ai` 邮箱 (`suzhe.ai/mail`)](https://suzhe.ai/mail)** — 快速接收注册验证码与通知邮件。
 - **[开源与免费工具总览 (`suzhe.ai/opensource`)](https://suzhe.ai/opensource)** — 汇总全部开源仓库、排障文档与免费工具。
@@ -96,6 +97,7 @@
 
 ## Deep-Dive Guides / 专题子文档
 
+- [2026-12 GPT-6.3 Astra、Meet Skydive、ChatGPT/Codex 合并共用池与 Dotmail 实战指南（GitHub Pages）](https://suzhe-ai.github.io/ai-dev-setup-guide/gpt-6-3-astra-skydive-guide.html) · [官网中文](https://suzhe.ai/gpt-6-3-astra) · [English](https://suzhe.ai/en/gpt-6-3-astra)
 - [完整简体中文 2026 开通、价格实测与避坑指南 (`README.zh-CN.md`)](README.zh-CN.md)
 - [2026 Google AI Pro（原 Gemini Pro）与 Google AI Ultra 开通与 4 步预检（中文）](docs/zh-CN/google-ai-pro-gemini-guide-2026.md)
 - [2026 ChatGPT Plus / Pro（10X/20X/50X）免密码开通、质保边界与 Codex 排障（中文）](docs/zh-CN/chatgpt-plus-pro-recharge-guide-2026.md)
