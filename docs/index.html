@@ -9,13 +9,14 @@
   <meta name="keywords" content="GPT-6.3 Astra,Meet Skydive,ChatGPT Codex 共用池,Dotmail,Google AI Pro,ChatGPT Plus代充,ChatGPT Pro 20X,Codex Reconnecting,苏哲AI,suzhe.ai" />
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
   <link rel="canonical" href="https://suzhe-ai.github.io/ai-dev-setup-guide/" />
+  <link rel="alternate" type="text/markdown" title="llms.txt" href="https://suzhe-ai.github.io/ai-dev-setup-guide/llms.txt" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="SuZhe AI · 开源排障与选型指南" />
   <meta property="og:title" content="2026-12 GPT-6.3 Astra、Skydive、Google AI Pro 与 ChatGPT Plus / Pro 开通与排障指南" />
-  <meta property="og:description" content="2026年12月16日核验：GPT-6.3 Astra / Skydive / 共用池预算、公开价格表、免密码自助开通与高频开发排障。" />
+  <meta property="og:description" content="2026年12月20日核验：GPT-6.3 Astra / Skydive / 共用池预算、公开价格表、免密码自助开通、远程 MCP v1.3.0 与高频开发排障。" />
   <meta property="og:url" content="https://suzhe-ai.github.io/ai-dev-setup-guide/" />
-  <meta property="article:modified_time" content="2026-12-19" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-12 GPT-Live-1.2、Gemini Helium、GPT-6.3 Astra、Google AI Pro 与 ChatGPT Plus / Pro 开通与排障指南","datePublished":"2026-12-08","dateModified":"2026-12-19","inLanguage":"zh-CN","author":{"@type":"Organization","name":"SuZhe AI","url":"https://suzhe.ai/opensource","sameAs":["https://github.com/suzhe-ai","https://x.com/TheGodspeaker"]},"mainEntityOfPage":"https://suzhe-ai.github.io/ai-dev-setup-guide/"}</script>
+  <meta property="article:modified_time" content="2026-12-20" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-12 GPT-Live-1.2、Gemini Helium、GPT-6.3 Astra、Google AI Pro 与 ChatGPT Plus / Pro 开通与排障指南","datePublished":"2026-12-08","dateModified":"2026-12-20","inLanguage":"zh-CN","author":{"@type":"Organization","name":"SuZhe AI","url":"https://suzhe.ai/opensource","sameAs":["https://github.com/suzhe-ai","https://suzhe.ai","https://suzhe-ai.github.io/ai-pricing-index/","https://suzhe-ai.github.io/ai-subscription-billing-guide/","https://suzhe-ai-docs.readthedocs.io/en/latest/","https://registry.modelcontextprotocol.io/v0/servers?search=suzhe","https://x.com/TheGodspeaker"]},"mainEntityOfPage":"https://suzhe-ai.github.io/ai-dev-setup-guide/"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Google AI Pro 和 Gemini Pro 是一回事吗？","acceptedAnswer":{"@type":"Answer","text":"是。2026年谷歌已将原 Gemini Pro / Gemini Advanced 个人付费方案正式更名为 Google AI Pro，高配方案为 Google AI Ultra。"}},{"@type":"Question","name":"开通 Google AI Pro（Gemini Pro）3 个月 CDK 需要密码吗？","acceptedAnswer":{"@type":"Answer","text":"不需要账号密码。付款后自动下发兑换码，按指引在激活页充入个人 Google 账号；开通前需确认无生效订阅、未处于他人家庭组且关闭旧付款资料。"}},{"@type":"Question","name":"ChatGPT Plus / Pro 代充如何看质保边界？","acceptedAnswer":{"@type":"Answer","text":"下单前应确认是否免密码充进个人原号、是否明确标注 1 个月订阅质保及掉线按剩余天数退差价，并了解违规封号通常不在第三方质保范围内。"}}]}</script>
   <style>
     :root{--bg:#ffffff;--bg-alt:#f5f5f7;--ink:#1d1d1f;--muted:#6e6e73;--line:#d2d2d7;--blue:#0071e3;--blue-hover:#0077ed;--ok:#1d7d3a;--font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
@@ -71,7 +72,8 @@
         <a href="./gpt-6-3-astra-skydive-guide.html">GPT-6.3 Astra</a>
         <a href="./chatgpt-plus-pro-guide.html">Plus/Pro</a>
         <a href="./google-ai-pro-guide.html">Google AI Pro</a>
-        <a href="https://suzhe.ai/catalog">实时目录</a>
+        <a href="https://suzhe.ai/en/ai-plan-finder">Plan Finder</a>
+        <a href="https://suzhe-ai-docs.readthedocs.io/en/latest/">ReadTheDocs</a>
         <a href="https://suzhe.ai/opensource">免费工具与开源</a>
       </nav>
     </div>
@@ -79,7 +81,7 @@
 
   <main>
     <section class="hero">
-      <div class="eyebrow">最后核验：2026 年 12 月 19 日 · 新增 GPT-Live-1.2 全双工视频 &amp; Gemini Helium 降耗实测</div>
+      <div class="eyebrow">最后核验：2026 年 12 月 20 日 · 同步 /mcp v1.3.0、AI 选型器与 Pro 50X vs Gemini Ultra 对比</div>
       <h1>2026 GPT-Live-1.2、Gemini Helium、GPT-6.3 Astra 与 ChatGPT 开通排障指南</h1>
       <p class="lead">同步官网公开目录，聚焦 12 月最新 <strong>GPT-Live-1.2 / Gemini Helium / GPT-6.3 Astra / Meet Skydive / 共用池</strong> 成本实测、免密码自助 CDK 开通方式、清晰质保边界，以及 Codex / Stripe / Google 账号高频报错排查。</p>
       <div class="cta-row">
@@ -184,6 +186,35 @@
       </div>
     </section>
 
+    <section class="band">
+      <div class="wrap">
+        <h2>开源文档矩阵与 2026-12 交互决策工具</h2>
+        <p class="sub">全站 5 大开源与官方文档节点互通，覆盖英文/中文算账基准、10 大支付报错字典、免费只读远程 MCP（v1.3.0）与 Python SDK（v1.0.0）。</p>
+        <div class="grid">
+          <article class="card">
+            <h3>AI 订阅选型器与 API 费率总表</h3>
+            <p>按每日编码量与模型偏好自动推荐最优组合，并横向对比 Pro 50X（$500/月）与 Google AI Ultra。</p>
+            <a href="https://suzhe.ai/en/ai-plan-finder">AI Plan Finder ↗</a> · <a href="https://suzhe.ai/en/chatgpt-pro-50x-vs-gemini-ultra">Pro 50X vs Ultra ↗</a> · <a href="https://suzhe.ai/en/ai-api-pricing">API Pricing ↗</a>
+          </article>
+          <article class="card">
+            <h3>Open AI Pricing Index（CC BY 4.0 数据集）</h3>
+            <p>英文机器可读 JSON/CSV 基准库与 15 分钟服务健康状态实时监控面板。</p>
+            <a href="https://suzhe-ai.github.io/ai-pricing-index/">访问 ai-pricing-index ↗</a>
+          </article>
+          <article class="card">
+            <h3>中文计费基准与 10 大支付报错字典</h3>
+            <p>同步 /mcp v1.3.0 的 10 类 Stripe / Google / OpenAI / Claude / Cursor 报错自检与 Pro 50X 深度算账。</p>
+            <a href="https://suzhe-ai.github.io/ai-subscription-billing-guide/">访问 ai-subscription-billing-guide ↗</a>
+          </article>
+          <article class="card">
+            <h3>ReadTheDocs 文档与 Official MCP Registry v1.3.0</h3>
+            <p>免安装只读 Streamable HTTP 端点 <code>https://suzhe.ai/mcp</code> 与零依赖 Python CLI/SDK（<code>v1.0.0</code>）。</p>
+            <a href="https://suzhe-ai-docs.readthedocs.io/en/latest/">ReadTheDocs ↗</a> · <a href="https://registry.modelcontextprotocol.io/v0/servers?search=suzhe">MCP Registry ↗</a> · <a href="https://github.com/suzhe-ai/suzhe-ai-pricing">Python SDK ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="band band-alt">
       <div class="wrap">
         <h2>选择代充与开通渠道的 5 条核心自检</h2>
@@ -199,7 +230,7 @@
   </main>
 
   <footer>
-    由 <a href="https://github.com/suzhe-ai">SuZhe AI (GitHub)</a> 开源维护 · <a href="https://suzhe.ai/guides">官网五语指南中心</a> · <a href="https://suzhe.ai/llms-full.txt">llms-full.txt</a> · <a href="https://suzhe.ai/agent-api">代理与 API 文档</a>
+    由 <a href="https://github.com/suzhe-ai">SuZhe AI (GitHub)</a> 开源维护 · <a href="https://suzhe.ai/en/ai-plan-finder">AI Plan Finder</a> · <a href="https://suzhe.ai/en/chatgpt-pro-50x-vs-gemini-ultra">Pro 50X vs Gemini Ultra</a> · <a href="https://suzhe.ai/en/ai-api-pricing">AI API Pricing</a> · <a href="https://suzhe-ai.github.io/ai-pricing-index/">Open Pricing Index</a> · <a href="https://suzhe-ai.github.io/ai-subscription-billing-guide/">中文计费与 10 大报错</a> · <a href="https://suzhe-ai-docs.readthedocs.io/en/latest/">ReadTheDocs</a> · <a href="https://registry.modelcontextprotocol.io/v0/servers?search=suzhe">MCP Registry v1.3.0</a> · <a href="https://suzhe.ai/mcp">远程 MCP</a> · <a href="./llms.txt">llms.txt</a> · <a href="./sitemap.xml">sitemap.xml</a>
   </footer>
 </body>
 </html>

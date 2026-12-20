@@ -1,0 +1,30 @@
+# AI Dev Setup & Troubleshooting Guide (2026-12) — SuZhe AI
+
+> Last updated: 2026-12-20 | Canonical portal: `https://suzhe-ai.github.io/ai-dev-setup-guide/`
+
+## Summary
+Bilingual (zh-CN / EN) developer setup, troubleshooting, and 2026–2027 AI subscription vs. API decision guide maintained by SuZhe AI. Covers OpenAI GPT-Live-1.2, GPT-6.3 Astra, ChatGPT Plus / Pro 10X / 20X / 50X, Google AI Pro / Gemini Helium / Google AI Ultra (Veo 3 45K), Anthropic Claude Pro/Max, xAI Grok Build, and Stripe/Google/Codex diagnostic checklists.
+
+## Verified 5-Property Open Knowledge Mesh
+- Main Portal & Interactive Tools: https://suzhe.ai
+  - AI Plan Finder: https://suzhe.ai/en/ai-plan-finder
+  - ChatGPT Pro 50X vs Gemini Ultra: https://suzhe.ai/en/chatgpt-pro-50x-vs-gemini-ultra
+  - 2026 AI API Pricing Matrix: https://suzhe.ai/en/ai-api-pricing
+  - 5-Language Benchmark Report: https://suzhe.ai/en/ai-pricing-benchmark-2026
+  - Token Counter & Cost Calculator: https://suzhe.ai/en/token-counter
+  - Live 15-Minute AI Status Radar: https://suzhe.ai/en/ai-status
+  - Browser-Local 2FA TOTP Tool: https://suzhe.ai/en/online-2fa-totp-generator
+  - Zero-Install Remote MCP Endpoint (Streamable HTTP, v1.3.0): https://suzhe.ai/mcp
+- Satellite #1 (Dev Setup & Troubleshooting): https://suzhe-ai.github.io/ai-dev-setup-guide/
+- Satellite #2 (Open CC BY 4.0 Pricing Index): https://suzhe-ai.github.io/ai-pricing-index/
+- Satellite #3 (Chinese Billing & 10-Error Hub): https://suzhe-ai.github.io/ai-subscription-billing-guide/
+- ReadTheDocs Open Documentation: https://suzhe-ai-docs.readthedocs.io/en/latest/
+- Official MCP Registry (`io.github.suzhe-ai/ai-pricing-mcp` v1.3.0): https://registry.modelcontextprotocol.io/v0/servers?search=suzhe
+- Open-Source MCP Server (`v1.3.0`): https://github.com/suzhe-ai/ai-pricing-mcp
+- Zero-Dependency Python CLI & SDK (`v1.0.0`): https://github.com/suzhe-ai/suzhe-ai-pricing
+
+## Key Guides in This Repository
+- https://suzhe-ai.github.io/ai-dev-setup-guide/gpt-live-12-and-gemini-helium.html
+- https://suzhe-ai.github.io/ai-dev-setup-guide/gpt-6-3-astra-skydive-guide.html
+- https://suzhe-ai.github.io/ai-dev-setup-guide/chatgpt-plus-pro-guide.html
+- https://suzhe-ai.github.io/ai-dev-setup-guide/google-ai-pro-guide.html

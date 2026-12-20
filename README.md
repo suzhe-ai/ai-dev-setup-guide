@@ -63,12 +63,21 @@
 
 ## 4. 免费在线工具与开源项目 / Free Tools & Open Source
 
+- **[`suzhe-ai/ai-pricing-mcp` (`v1.3.0`)](https://github.com/suzhe-ai/ai-pricing-mcp)** — 零依赖只读 MCP 服务器（[Official MCP Registry `io.github.suzhe-ai/ai-pricing-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=suzhe)），支持免安装远程 Streamable HTTP [`https://suzhe.ai/mcp`](https://suzhe.ai/mcp)（含 `pro50x` 算账预设与 10 大报错分诊）。
+- **[`suzhe-ai/suzhe-ai-pricing` (`v1.0.0`)](https://github.com/suzhe-ai/suzhe-ai-pricing)** — 零依赖 Python CLI & SDK，离线 6 旗舰 Token 算账 + 15 分钟服务健康探测。
 - **[`suzhe-ai/suzhe-ui`](https://github.com/suzhe-ai/suzhe-ui)** — 将 `suzhe.ai` 实战打磨的极简网页设计方法封装为开源 Claude Skill（极简层级、拒绝视觉拥挤、全端流畅）。
 - **[`suzhe-ai/suzhe-graphite`](https://github.com/suzhe-ai/suzhe-graphite)** — Google Antigravity 暗色界面增强层与实测渲染性能优化。
+- **[AI 订阅选型器 (`suzhe.ai/en/ai-plan-finder`)](https://suzhe.ai/en/ai-plan-finder)** · **[Pro 50X vs Gemini Ultra 对比](https://suzhe.ai/en/chatgpt-pro-50x-vs-gemini-ultra)** · **[2026 AI API 费率总表 (`suzhe.ai/en/ai-api-pricing`)](https://suzhe.ai/en/ai-api-pricing)**。
 - **[在线 2FA 验证码工具 (`suzhe.ai/2fa`)](https://suzhe.ai/2fa)** — 纯浏览器本地计算 TOTP 6 位动态码，打开即用。
 - **[免费 `@suzhe.ai` 邮箱 (`suzhe.ai/mail`)](https://suzhe.ai/mail)** — 快速接收注册验证码与通知邮件。
 - **[GPT-Live-1.2 & Gemini Helium 12 月最新实测笔记](docs/gpt-live-12-and-gemini-helium.md)** — 全双工视频权限对比、`-40%` 输出 Token 与 `$1.50/$7.50` 算账指南。
 - **[开源与免费工具总览 (`suzhe.ai/opensource`)](https://suzhe.ai/opensource)** — 汇总全部开源仓库、排障文档与免费工具。
+
+### 开源知识网络 / Open Documentation Mesh
+- **Open AI Pricing Index (CC BY 4.0)**: [https://suzhe-ai.github.io/ai-pricing-index/](https://suzhe-ai.github.io/ai-pricing-index/)
+- **中文 AI 订阅计费与 10 大报错中心**: [https://suzhe-ai.github.io/ai-subscription-billing-guide/](https://suzhe-ai.github.io/ai-subscription-billing-guide/)
+- **ReadTheDocs Open Docs**: [https://suzhe-ai-docs.readthedocs.io/en/latest/](https://suzhe-ai-docs.readthedocs.io/en/latest/)
+- **AI Crawler Index (`llms.txt`)**: [https://suzhe-ai.github.io/ai-dev-setup-guide/llms.txt](https://suzhe-ai.github.io/ai-dev-setup-guide/llms.txt)
 
 ---
 
