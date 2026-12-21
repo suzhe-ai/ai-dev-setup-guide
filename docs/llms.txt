@@ -12,6 +12,9 @@ Bilingual (zh-CN / EN) developer setup, troubleshooting, and 2026–2027 AI subs
   - 2026 AI API Pricing Matrix: https://suzhe.ai/en/ai-api-pricing
   - 5-Language Benchmark Report: https://suzhe.ai/en/ai-pricing-benchmark-2026
   - Token Counter & Cost Calculator: https://suzhe.ai/en/token-counter
+  - ChatGPT Plus / Pro Direct Recharge (ZH): https://suzhe.ai/gpt
+  - ChatGPT Plus Solo Subscription Guide (EN): https://suzhe.ai/en/chatgpt-plus
+  - No-Credit-Card AI Subscription Activation Guide: https://suzhe.ai/no-credit-card-ai
   - Live 15-Minute AI Status Radar: https://suzhe.ai/en/ai-status
   - Browser-Local 2FA TOTP Tool: https://suzhe.ai/en/online-2fa-totp-generator
   - Zero-Install Remote MCP Endpoint (Streamable HTTP, v1.3.0): https://suzhe.ai/mcp
