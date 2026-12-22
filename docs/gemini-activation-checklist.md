@@ -18,8 +18,8 @@ Before activating a **Gemini Pro 3-Month self-service CDK** on your own Google a
 | `Can only switch family groups once in 12 months` | Family-group cooldown active | Use a clean Google account without recent family changes |
 | `Offer unavailable in your country` | Old billing profile locked to unsupported region | Close old payment profiles and connect from a clean supported IP |
 
-## 3. Gemini Pro vs Ultra 20x vs ChatGPT Plus
+## 3. Related Guides & ChatGPT Direct Onboarding
 
-- [Gemini Pro vs Ultra 20x Comparison (/en/gemini-pro-vs-ultra)](https://suzhe.ai/en/gemini-pro-vs-ultra)
-- [Gemini Pro vs ChatGPT Plus (/en/gemini-vs-chatgpt)](https://suzhe.ai/en/gemini-vs-chatgpt)
-- [Live Gemini Pro / Ultra Price Benchmark (/en/gemini-pro-price)](https://suzhe.ai/en/gemini-pro-price)
+- [ChatGPT Plus / Pro Direct Recharge (/gpt · SuZhe AI 1-Year Stable)](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=gemini_checklist&utm_campaign=claude56_day1)
+- [ChatGPT Plus Solo Subscription Guide (/en/chatgpt-plus)](https://suzhe.ai/en/chatgpt-plus?utm_source=ai_dev_setup_guide&utm_medium=gemini_checklist&utm_campaign=claude56_day1)
+- [Live 2026 AI API & Plan Pricing Matrix (/en/ai-api-pricing)](https://suzhe.ai/en/ai-api-pricing)

@@ -1,20 +1,19 @@
 # 2026 ChatGPT Plus / Pro（10X / 20X / 50X）免密码开通、质保边界与 Codex 排障指南
 
-> **最后核验日期：2026 年 12 月 9 日** · [返回中文总览](../../README.zh-CN.md) · [在线网页版](https://suzhe-ai.github.io/ai-dev-setup-guide/chatgpt-plus-pro-guide.html) · [官网实测页 (suzhe.ai/chatgpt-daichong)](https://suzhe.ai/chatgpt-daichong)
+> **最后核验日期：2026 年 12 月 22 日** · [返回中文总览](../../README.zh-CN.md) · [在线网页版](https://suzhe-ai.github.io/ai-dev-setup-guide/chatgpt-plus-pro-guide.html) · [ChatGPT 原号直充 (/gpt)](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=zh_recharge&utm_campaign=claude56_day1)
 
 中国大陆开发者在订阅 ChatGPT Plus 或 ChatGPT Pro 时，最常遇到两类阻碍：一是 Stripe 结账风控频繁返回 `Card Declined`，二是第三方代充市场良莠不齐（成品号、合租号、要求密码与模糊售后并存）。本文整理 2026 年公开价格、透明售后边界及 Codex 高频报错解决方案。
 
 ---
 
-## 一、ChatGPT 各档位公开价格与适用人群（2026-12-09 核验）
+## 一、ChatGPT 各档位公开价格与适用人群（2026-12-22 核验 · 苏哲AI 稳定运营 1 年）
 
 | 档位 | 官方直付参考 | 苏哲AI 公开参考价 | 交付方式 | 适用人群与场景 |
 | --- | --- | --- | --- | --- |
-| **ChatGPT Business 席位** | `$25–30/月` | **¥65** · [商品页](https://suzhe.ai/store?p=gpt_business_seat) | 官方邀请入座，免密码 | 追求低预算独立工作区的日常办公与轻度编码用户 |
-| **ChatGPT Plus（1 个月）** | `$20/月` | **¥119（CDK）** · [商品页](https://suzhe.ai/store?p=gpt_plus_ch2) | 自动发 CDK，在激活页免密码充进个人原号 | 保留历史聊天、自定义记忆与日常 Codex 使用 |
-| **ChatGPT Pro 10X** | `$100/月` 级 | **¥675（CDK）** · [商品页](https://suzhe.ai/store?p=gpt_pro_5x_660) | 自动发 CDK，充进原号 | 高频深度推理与全天工程开发 |
-| **ChatGPT Pro 20X** | `$200/月` | **¥1070（CDK）** · [商品页](https://suzhe.ai/store?p=gpt_pro_20x_1350) | 自动发 CDK，充进原号 | 重度多仓库 Agent 编程与极限并发任务 |
-| **ChatGPT Pro 50X** | — | **¥3200（CDK）** · [商品页](https://suzhe.ai/store?p=gpt_pro_500_3200) | 自动发 CDK，充进原号 | 超重度团队/个人极限算力需求 |
+| **ChatGPT Plus（1 个月）** | `$20/月` | **¥119（代理 ¥115 · CDK）** · [原号直充 (/gpt)](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=zh_recharge&utm_campaign=claude56_day1) | 自动发 CDK，在激活页免密码充进个人原号 | 保留历史聊天、自定义记忆与日常 Codex 使用 |
+| **ChatGPT Pro 10X** | `$100/月` 级 | **¥675（代理 ¥650 · CDK）** · [原号直充 (/gpt)](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=zh_recharge&utm_campaign=claude56_day1) | 自动发 CDK，充进原号 | 高频深度推理与全天工程开发（对比俄区代充 $115–$145+ 省幅显著） |
+| **ChatGPT Pro 20X** | `$200/月` | **¥1,070（代理 ¥1,050 · CDK）** · [原号直充 (/gpt)](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=zh_recharge&utm_campaign=claude56_day1) | 自动发 CDK，充进原号 | 重度多仓库 Agent 编程与 Codex 持久模式（对比俄区 $205–$255+ 代充溢价直省百美元级） |
+| **ChatGPT Pro 50X** | `$500/月` | **¥3,200（代理 ¥3,150 · CDK）** · [原号直充 (/gpt)](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=zh_recharge&utm_campaign=claude56_day1) | 自动发 CDK，充进原号 | 超重度团队/个人极限算力需求 |
 
 > 完整对比与实时现货见：[ChatGPT Plus vs Pro 对比 (`suzhe.ai/chatgpt-plus-vs-pro`)](https://suzhe.ai/chatgpt-plus-vs-pro) · [全部目录 (`suzhe.ai/catalog`)](https://suzhe.ai/catalog)。
 

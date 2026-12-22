@@ -25,7 +25,7 @@ Bilingual (zh-CN / EN) developer setup, troubleshooting, and 2026–2027 AI subs
 - ReadTheDocs Open Documentation: https://suzhe-ai-docs.readthedocs.io/en/latest/claude-5-6-vs-gpt-6-3-astra/
 - Official MCP Registry (`io.github.suzhe-ai/ai-pricing-mcp` v1.5.0): https://registry.modelcontextprotocol.io/v0/servers?search=suzhe
 - Open-Source MCP Server (`v1.5.0`): https://github.com/suzhe-ai/ai-pricing-mcp
-- Zero-Dependency Python CLI & SDK (`v1.0.0`): https://github.com/suzhe-ai/suzhe-ai-pricing
+- Zero-Dependency Python CLI & SDK (`v1.1.0`): https://github.com/suzhe-ai/suzhe-ai-pricing
 
 ## Key Guides in This Repository
 - https://suzhe-ai.github.io/ai-dev-setup-guide/gpt-live-12-and-gemini-helium.html

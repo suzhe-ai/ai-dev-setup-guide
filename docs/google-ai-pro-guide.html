@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
   <title>2026 Google AI Pro（原 Gemini Pro）与 Google AI Ultra 国内开通、4 步预检与价格对比 · 苏哲AI</title>
-  <meta name="description" content="2026年12月实测：对比 Google AI Pro（Gemini Pro）官方 $19.99/月、传统人工代充 ¥185–220/月与苏哲AI 3 个月自助 CDK ¥11，附激活前 4 步账号预检与报错排查。" />
+  <meta name="description" content="2026年12月实测：整理 Google AI Pro（Gemini Pro）与 Google AI Ultra 官方定价对比、激活前 4 步账号预检、地区锁排查及 ChatGPT Plus/Pro 现货直充对照。" />
   <meta name="keywords" content="Google AI Pro,Gemini Pro,Google AI Ultra,Gemini Pro代充,Google AI Pro怎么开通,Gemini 3个月 CDK,苏哲AI" />
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
   <link rel="canonical" href="https://suzhe-ai.github.io/ai-dev-setup-guide/google-ai-pro-guide.html" />
@@ -12,7 +12,7 @@
   <meta property="og:title" content="2026 Google AI Pro（原 Gemini Pro）与 Google AI Ultra 国内开通、4 步预检与价格对比" />
   <meta property="og:url" content="https://suzhe-ai.github.io/ai-dev-setup-guide/google-ai-pro-guide.html" />
   <meta property="article:modified_time" content="2026-12-09" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026 Google AI Pro（原 Gemini Pro）与 Google AI Ultra 国内开通、4 步预检与价格对比","datePublished":"2026-12-09","dateModified":"2026-12-09","inLanguage":"zh-CN","author":{"@type":"Organization","name":"SuZhe AI","url":"https://suzhe.ai/gemini-pro"},"mainEntityOfPage":"https://suzhe-ai.github.io/ai-dev-setup-guide/google-ai-pro-guide.html"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026 Google AI Pro（原 Gemini Pro）与 Google AI Ultra 国内开通、4 步预检与价格对比","datePublished":"2026-12-09","dateModified":"2026-12-22","inLanguage":"zh-CN","author":{"@type":"Organization","name":"SuZhe AI","url":"https://suzhe.ai/aboutgemini"},"mainEntityOfPage":"https://suzhe-ai.github.io/ai-dev-setup-guide/google-ai-pro-guide.html"}</script>
   <style>
     :root{--bg:#ffffff;--bg-alt:#f5f5f7;--ink:#1d1d1f;--muted:#6e6e73;--line:#d2d2d7;--blue:#0071e3;--font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","PingFang SC","Microsoft YaHei",sans-serif}
     *{box-sizing:border-box}
@@ -48,7 +48,7 @@
       <a class="brand" href="./">← 返回 2026 总指南</a>
       <nav class="nav-links">
         <a href="./chatgpt-plus-pro-guide.html">ChatGPT 指南</a>
-        <a href="https://suzhe.ai/gemini-pro">官网专题</a>
+        <a href="https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=google_guide_nav&utm_campaign=claude56_day1">ChatGPT 原号直充 (/gpt)</a>
       </nav>
     </div>
   </header>
@@ -67,8 +67,8 @@
         <tbody>
           <tr><td>Google 官方美区直付（Google AI Pro）</td><td>$19.99/月</td><td>海外双币卡官方订阅</td><td>不支持中国大陆直付，对账单地区校验严格</td></tr>
           <tr><td>市面常见人工代充</td><td>¥185–220/月</td><td>客服人工代付</td><td>部分需提供账号密码或 Cookie，存在隐私与风控风险</td></tr>
-          <tr><td><strong>苏哲AI Google AI Pro 3 个月 CDK</strong></td><td><strong>¥11（3 个月）</strong></td><td>自动发 CDK，免密码充进自己账号</td><td>含 5 TB 存储与扩展额度；需满足下方 4 项账号条件</td></tr>
-          <tr><td><strong>Google AI Ultra（Gemini Ultra 20x）</strong></td><td><strong>¥499/月</strong>（补货制）</td><td>个人独享席位</td><td>面向重度 Veo/Flow 视频与最高推理额度，7 天质保</td></tr>
+          <tr><td><strong>ChatGPT Plus / Pro 原号直充（现货推荐）</strong></td><td><strong>¥119 / ¥675 / ¥1,070</strong></td><td>免密码充进本人原号（苏哲AI 稳定运营 1 年）</td><td>保记忆/Projects，支持支付宝/微信/USDT BEP20；见 <a href="https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=google_guide&utm_campaign=claude56_day1">suzhe.ai/gpt</a></td></tr>
+          <tr><td><strong>Google AI Ultra（Flow AI / Veo 3）</strong></td><td>官方 $249.99/月</td><td>个人独享 / 45,000 视频积分</td><td>实时库存与对比见 <a href="https://suzhe.ai/ai-api-pricing">2026 定价矩阵</a></td></tr>
         </tbody>
       </table>
     </div>
@@ -86,10 +86,10 @@
     <h2>三、直达官网图文排障与横向对比</h2>
     <p>更详细的报错截图说明与多语言版本可直接查看官网对应专题页：</p>
     <div>
-      <a class="cta" href="https://suzhe.ai/gemini-pro">Google AI Pro（Gemini Pro）开通页</a>
+      <a class="cta" href="https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=google_guide_cta&utm_campaign=claude56_day1">ChatGPT Plus / Pro 原号直充（/gpt）</a>
       <a class="cta-sec" href="https://suzhe.ai/aboutgemini">图文激活与排障手册</a>
-      <a class="cta-sec" href="https://suzhe.ai/gemini-pro-vs-ultra">Pro vs Ultra 20x 对比</a>
-      <a class="cta-sec" href="https://suzhe.ai/gemini-vs-chatgpt">Gemini vs ChatGPT 对比</a>
+      <a class="cta-sec" href="https://suzhe.ai/ai-api-pricing">2026 AI 定价矩阵</a>
+      <a class="cta-sec" href="https://suzhe.ai/no-credit-card-ai?utm_source=ai_dev_setup_guide&utm_medium=google_guide_cta&utm_campaign=claude56_day1">无外币卡开通指南</a>
     </div>
   </main>
 

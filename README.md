@@ -99,7 +99,7 @@
 
 ## 社区与更新 / Links
 
-- Official Storefront: [https://suzhe.ai/store](https://suzhe.ai/store)
+- Direct ChatGPT Onboarding Hub (SuZhe AI · 1-Year Stable): [https://suzhe.ai/gpt](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme&utm_campaign=claude56_day1) · [EN Plus Guide](https://suzhe.ai/en/chatgpt-plus?utm_source=ai_dev_setup_guide&utm_medium=readme&utm_campaign=claude56_day1) · [RU Payment Guide](https://suzhe.ai/ru/chatgpt-russia-payment?utm_source=ai_dev_setup_guide&utm_medium=readme&utm_campaign=claude56_day1)
 - X (Twitter): [@TheGodspeaker](https://x.com/TheGodspeaker)
 - Telegram Announcements: [@suzheaichannel](https://t.me/suzheaichannel)
 - Telegram Community: [@suzheaichat](https://t.me/suzheaichat)

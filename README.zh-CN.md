@@ -1,6 +1,6 @@
 # 2026 国内开通与订阅 Google AI Pro（Gemini Pro）/ ChatGPT Plus / Pro / Grok 实测避坑指南
 
-> **最后核验日期：2026 年 12 月 9 日** · 在线阅读版（GitHub Pages）：**[https://suzhe-ai.github.io/ai-dev-setup-guide/](https://suzhe-ai.github.io/ai-dev-setup-guide/)** · [English README](README.md) · [实时官网目录 (suzhe.ai/catalog)](https://suzhe.ai/catalog)
+> **最后核验日期：2026 年 12 月 22 日** · 在线阅读版（GitHub Pages）：**[https://suzhe-ai.github.io/ai-dev-setup-guide/](https://suzhe-ai.github.io/ai-dev-setup-guide/)** · [English README](README.md) · [ChatGPT 原号直充 (/gpt)](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=claude56_day1) · [实时官网目录](https://suzhe.ai/catalog)
 
 本手册由 **[苏哲AI (SuZhe AI)](https://suzhe.ai/opensource)** 开源维护（同步维护 [`suzhe-ui`](https://github.com/suzhe-ai/suzhe-ui) 与 [`suzhe-graphite`](https://github.com/suzhe-ai/suzhe-graphite)），面向中国大陆与海外开发者整理 2026 年主流 AI 会员的**官方新命名对照、免密码自助开通方式、公开价格与质保边界、高频报错排查**。
 
@@ -8,18 +8,14 @@
 
 ---
 
-## 一、2026 核心档位公开价格与开通方式对照（2026-12-09 核验）
+## 一、2026 核心档位公开价格与开通方式对照（2026-12-22 核验 · 苏哲AI 稳定运营 1 年）
 
-| 订阅方案（含 2026 官方新名） | 官方直付参考价 | 苏哲AI 公开参考价（实时见官网） | 交付与开通方式 | 售后与质保边界 | 详细专题 |
+| 订阅方案（现货主推） | 官方直付参考价 | 苏哲AI 公开参考价（实时见官网） | 交付与开通方式 | 售后与质保边界 | 详细专题 |
 | --- | --- | --- | --- | --- | --- |
-| **Google AI Pro（原 Gemini Pro）3 个月** | `$19.99/月` | **¥11（3 个月 CDK）** | 自动发 CDK，在激活页免密码充进自己 Google 号 | 保激活成功；开通前须查 4 项账号条件 | [Google AI Pro 完整指南](docs/zh-CN/google-ai-pro-gemini-guide-2026.md) · [官网](https://suzhe.ai/gemini-pro) |
-| **Google AI Ultra（Gemini Ultra 20x）** | `$99.99+/月` | **¥499/月**（按补货开放） | 个人独享席位 | 明确标注 7 天质保 | [Pro vs Ultra 对比](https://suzhe.ai/gemini-pro-vs-ultra) |
-| **ChatGPT Business 席位** | `$25–30/月` | **¥65** | 免密码发邀入座，独立账号使用 | 官网明示售后规则 | [代充对比](https://suzhe.ai/chatgpt-daichong) |
-| **ChatGPT Plus（1 个月）** | `$20/月` | **¥119（CDK）** | 自动发 CDK，激活页免密码直充原号 | 质保 1 个月，掉订阅按剩余天数退差价，不保违规封号 | [ChatGPT Plus/Pro 指南](docs/zh-CN/chatgpt-plus-pro-recharge-guide-2026.md) · [官网](https://suzhe.ai/chatgpt-plus) |
-| **ChatGPT Pro 10X / 20X / 50X** | `$100–200+/月` | **¥675 / ¥1070 / ¥3200** | 自动发 CDK，激活页免密码直充原号 | 质保 1 个月，掉订阅按剩余天数退差价 | [Plus vs Pro 对比](https://suzhe.ai/chatgpt-plus-vs-pro) |
-| **Grok Plus / Premium / Super / Ultra** | `$8–100+/月` | **¥130 / ¥230 / ¥720 / ¥1400** | 自动发 CDK 核销 | 官网商品页明示 | [Claude / Grok 指南](https://suzhe.ai/claude-grok-guide) |
-| **Codex $100 Credits 账号** | `$100` 额度 | **¥110** | 独立额度账号交付 | 详见商品页 | [Codex 额度指南](https://suzhe.ai/codex-credits-guide) |
-| **Muse AI 1B Tokens / 邀请助力** | — | **¥9 / ¥0.49（助力现货）** | 独立号 / 自助助力 CDK | 详见商品页 | [Muse AI 指南](https://suzhe.ai/muse-ai) |
+| **ChatGPT Plus（1 个月）** | `$20/月` | **¥119（代理 ¥115 · CDK 现货）** | 自动发 CDK，激活页免密码直充原号 | 质保 1 个月，掉订阅按剩余天数退差价，不保违规封号 | [ChatGPT Plus/Pro 指南](docs/zh-CN/chatgpt-plus-pro-recharge-guide-2026.md) · [原号直充 (/gpt)](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=claude56_day1) |
+| **ChatGPT Pro 10X / 20X / 50X** | `$100–500/月` | **¥675 / ¥1,070 / ¥3,200** | 自动发 CDK，激活页免密码直充原号（10X 代理 ¥650 / 20X 代理 ¥1,050） | 质保 1 个月，掉订阅按剩余天数退差价 | [原号直充 (/gpt)](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=claude56_day1) · [RU USDT BEP20](https://suzhe.ai/ru/chatgpt-russia-payment?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=claude56_day1) |
+| **Grok Plus / Premium / Super / Ultra** | `$8–100+/月` | **¥130 / ¥230 / ¥720 / ¥1400** | 自动发 CDK / 客服辅助核销 | 官网商品页明示 | [Claude / Grok 指南](https://suzhe.ai/claude-grok-guide) |
+| **Google AI Pro（原 Gemini Pro）账号预检** | `$19.99/月` | 实时在售状态见 `/catalog` | 个人号 4 步预检与区域排查 | 开通前须查 4 项账号条件 | [4 步预检指南](docs/zh-CN/google-ai-pro-gemini-guide-2026.md) · [2026 定价矩阵](https://suzhe.ai/ai-api-pricing) |
 
 > 以上价格均同步自公开机器可读目录 [`https://suzhe.ai/ai-catalog.json`](https://suzhe.ai/ai-catalog.json)（支持支付宝、微信与全球 USDT BEP20 自动结算，免注册直接查单）。
 
