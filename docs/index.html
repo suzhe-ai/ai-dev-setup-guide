@@ -4,19 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
   <meta name="msvalidate.01" content="AF6DAA3E4FF143AD957E57E4B949A0F9" />
-  <title>2026-12 GPT-6.3 Astra、Meet Skydive、Google AI Pro 与 ChatGPT Plus / Pro 开通与排障指南 · 苏哲AI</title>
-  <meta name="description" content="2026年12月16日实测更新：整理 GPT-6.3 Astra / Meet Skydive / ChatGPT 与 Codex 合并共用池与 Dotmail 实战，以及 ChatGPT Plus ¥119、Pro 10X ¥675 / 20X ¥1070 / 50X ¥3200、Grok 与 Google AI Pro 公开报价与免密码开通步骤。" />
-  <meta name="keywords" content="GPT-6.3 Astra,Meet Skydive,ChatGPT Codex 共用池,Dotmail,Google AI Pro,ChatGPT Plus代充,ChatGPT Pro 20X,Codex Reconnecting,苏哲AI,suzhe.ai" />
+  <title>2026-12 Claude 5.6 vs GPT-6.3 Astra、Meet Skydive 与 ChatGPT Plus / Pro 开通排障指南 · 苏哲AI</title>
+  <meta name="description" content="2026年12月22日实测更新：对比 Anthropic Claude Opus 5.6（$4/$20, AA 65, Holiday 2x）&amp; Sonnet 5.6（$2/$10）vs OpenAI GPT-6.3 Astra（$8/$40, >272K 2x 悬崖, Plus/Pro 3x 额度, Persistent Mode 24h），整理 4 项 Claude 5.6 新 HTTP 400 报错及苏哲AI 稳定运营 1 年 ChatGPT Plus ¥119、Pro 10X ¥675 / 20X ¥1,070 原号直充指南。" />
+  <meta name="keywords" content="Claude Opus 5.6,Claude Sonnet 5.6,GPT-6.3 Astra,Persistent Mode,ChatGPT Plus代充,ChatGPT Pro 20X,Codex Reconnecting,苏哲AI,suzhe.ai" />
   <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
   <link rel="canonical" href="https://suzhe-ai.github.io/ai-dev-setup-guide/" />
   <link rel="alternate" type="text/markdown" title="llms.txt" href="https://suzhe-ai.github.io/ai-dev-setup-guide/llms.txt" />
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="SuZhe AI · 开源排障与选型指南" />
   <meta property="og:title" content="2026-12 GPT-6.3 Astra、Skydive、Google AI Pro 与 ChatGPT Plus / Pro 开通与排障指南" />
-  <meta property="og:description" content="2026年12月20日核验：GPT-6.3 Astra / Skydive / 共用池预算、公开价格表、免密码自助开通、远程 MCP v1.3.0 与高频开发排障。" />
+  <meta property="og:description" content="2026年12月22日核验：Claude Opus 5.6 / Sonnet 5.6 vs GPT-6.3 Astra 对比、4 项新 HTTP 400 报错、免密码原号直充与远程 MCP v1.5.0。" />
   <meta property="og:url" content="https://suzhe-ai.github.io/ai-dev-setup-guide/" />
-  <meta property="article:modified_time" content="2026-12-20" />
-  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-12 GPT-Live-1.2、Gemini Helium、GPT-6.3 Astra、Google AI Pro 与 ChatGPT Plus / Pro 开通与排障指南","datePublished":"2026-12-08","dateModified":"2026-12-20","inLanguage":"zh-CN","author":{"@type":"Organization","name":"SuZhe AI","url":"https://suzhe.ai/opensource","sameAs":["https://github.com/suzhe-ai","https://suzhe.ai","https://suzhe-ai.github.io/ai-pricing-index/","https://suzhe-ai.github.io/ai-subscription-billing-guide/","https://suzhe-ai-docs.readthedocs.io/en/latest/","https://registry.modelcontextprotocol.io/v0/servers?search=suzhe","https://x.com/TheGodspeaker"]},"mainEntityOfPage":"https://suzhe-ai.github.io/ai-dev-setup-guide/"}</script>
+  <meta property="article:modified_time" content="2026-12-22" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"2026-12 Claude Opus 5.6 & Sonnet 5.6 vs GPT-6.3 Astra 与 ChatGPT Plus / Pro 原号直充排障指南","datePublished":"2026-12-08","dateModified":"2026-12-22","inLanguage":"zh-CN","author":{"@type":"Organization","name":"SuZhe AI","url":"https://suzhe.ai/opensource","sameAs":["https://github.com/suzhe-ai","https://suzhe.ai","https://suzhe.ai/gpt","https://suzhe.ai/en/chatgpt-plus","https://suzhe.ai/no-credit-card-ai","https://suzhe-ai.github.io/ai-pricing-index/","https://suzhe-ai.github.io/ai-subscription-billing-guide/","https://suzhe-ai.github.io/ai-error-codes-reference/","https://suzhe-ai-docs.readthedocs.io/en/latest/","https://suzhe-ai-docs.readthedocs.io/en/latest/claude-5-6-vs-gpt-6-3-astra/","https://registry.modelcontextprotocol.io/v0/servers?search=suzhe","https://x.com/TheGodspeaker"]},"mainEntityOfPage":"https://suzhe-ai.github.io/ai-dev-setup-guide/"}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Google AI Pro 和 Gemini Pro 是一回事吗？","acceptedAnswer":{"@type":"Answer","text":"是。2026年谷歌已将原 Gemini Pro / Gemini Advanced 个人付费方案正式更名为 Google AI Pro，高配方案为 Google AI Ultra。"}},{"@type":"Question","name":"开通 Google AI Pro（Gemini Pro）3 个月 CDK 需要密码吗？","acceptedAnswer":{"@type":"Answer","text":"不需要账号密码。付款后自动下发兑换码，按指引在激活页充入个人 Google 账号；开通前需确认无生效订阅、未处于他人家庭组且关闭旧付款资料。"}},{"@type":"Question","name":"ChatGPT Plus / Pro 代充如何看质保边界？","acceptedAnswer":{"@type":"Answer","text":"下单前应确认是否免密码充进个人原号、是否明确标注 1 个月订阅质保及掉线按剩余天数退差价，并了解违规封号通常不在第三方质保范围内。"}}]}</script>
   <style>
     :root{--bg:#ffffff;--bg-alt:#f5f5f7;--ink:#1d1d1f;--muted:#6e6e73;--line:#d2d2d7;--blue:#0071e3;--blue-hover:#0077ed;--ok:#1d7d3a;--font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
@@ -81,64 +81,104 @@
 
   <main>
     <section class="hero">
-      <div class="eyebrow">最后核验：2026 年 12 月 20 日 · 同步 /mcp v1.3.0、AI 选型器与 Pro 50X vs Gemini Ultra 对比</div>
-      <h1>2026 GPT-Live-1.2、Gemini Helium、GPT-6.3 Astra 与 ChatGPT 开通排障指南</h1>
-      <p class="lead">同步官网公开目录，聚焦 12 月最新 <strong>GPT-Live-1.2 / Gemini Helium / GPT-6.3 Astra / Meet Skydive / 共用池</strong> 成本实测、免密码自助 CDK 开通方式、清晰质保边界，以及 Codex / Stripe / Google 账号高频报错排查。</p>
+      <div class="eyebrow">最后核验：2026 年 12 月 22 日 · 苏哲AI 稳定运营 1 年 · 同步 Claude 5.6 vs GPT-6.3 Astra 与 /mcp v1.5.0</div>
+      <h1>Claude Opus 5.6 &amp; Sonnet 5.6 vs GPT-6.3 Astra：2026 ChatGPT 原号直充与开发排障指南</h1>
+      <p class="lead">聚焦 12 月 21–22 日最新 <strong>Claude Opus 5.6 ($4/$20, AA 65, Holiday 2x) &amp; Sonnet 5.6 ($2/$10) vs GPT-6.3 Astra ($8/$40, &gt;272K 2x 悬崖, Plus/Pro 3x 额度, Persistent Mode 24h)</strong> 定量对照、4 项 Claude 5.6 新 HTTP 400 报错，以及<strong>苏哲AI 稳定运营 1 年</strong>现货免密码直充（Plus ¥119 / Pro 10X ¥675 / Pro 20X ¥1,070）。</p>
       <div class="cta-row">
-        <a class="btn btn-primary" href="./gpt-live-12-and-gemini-helium.html">GPT-Live-1.2 &amp; Gemini Helium 指南</a>
+        <a class="btn btn-primary" href="https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=hero&utm_campaign=claude56_day1">ChatGPT 原号直充（Plus ¥119 / Pro 10X ¥675 / Pro 20X ¥1,070）↗</a>
+        <a class="btn btn-ghost" href="https://suzhe.ai/en/chatgpt-plus?utm_source=ai_dev_setup_guide&utm_medium=hero&utm_campaign=claude56_day1">ChatGPT Plus Guide (EN) ↗</a>
+        <a class="btn btn-ghost" href="https://suzhe.ai/no-credit-card-ai?utm_source=ai_dev_setup_guide&utm_medium=hero&utm_campaign=claude56_day1">无外币卡开通指南 ↗</a>
+        <a class="btn btn-ghost" href="#claude56-vs-astra">Claude 5.6 vs GPT-6.3 Astra</a>
         <a class="btn btn-ghost" href="./gpt-6-3-astra-skydive-guide.html">GPT-6.3 Astra &amp; 共用池</a>
-        <a class="btn btn-ghost" href="https://suzhe.ai/gpt">GPT 原号直充指南 ↗</a>
-        <a class="btn btn-ghost" href="https://suzhe.ai/en/chatgpt-plus">ChatGPT Plus Guide (EN) ↗</a>
-        <a class="btn btn-ghost" href="https://suzhe.ai/no-credit-card-ai">无外币卡开通指南 ↗</a>
-        <a class="btn btn-ghost" href="./google-ai-pro-guide.html">Google AI Pro 4 步预检</a>
       </div>
     </section>
 
     <section class="band band-alt">
       <div class="wrap">
-        <h2>2026 主流档位公开报价与开通方式（2026-12-16 核验）</h2>
-        <p class="sub">所有参考价格同步自 <a href="https://suzhe.ai/ai-catalog.json">suzhe.ai/ai-catalog.json</a>，支持支付宝、微信与 USDT (BEP20) 自动结算，实时库存以官网商店页为准。</p>
+        <h2>2026 主流现货档位公开报价与开通方式（苏哲AI 稳定运营 1 年 · 2026-12-22 核验）</h2>
+        <p class="sub">现货价格同步自 <a href="https://suzhe.ai/ai-catalog.json">suzhe.ai/ai-catalog.json</a>，支持支付宝、微信与 USDT (BEP20) 自动结算，1–3 分钟免密码充进本人原号（保留对话记忆 / Projects / Custom GPTs）。</p>
         <div class="tbl-wrap">
           <table>
             <thead>
               <tr>
-                <th>订阅方案（含官方新名）</th>
+                <th>订阅方案（现货主推）</th>
                 <th>官方直付参考</th>
                 <th>苏哲AI 公开参考价</th>
                 <th>开通与交付方式</th>
-                <th>质保与说明</th>
+                <th>质保与直达锚链</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <td><strong>ChatGPT Plus（1 个月）</strong></td>
                 <td>$20/月</td>
-                <td class="price">¥119（CDK · 现货）</td>
+                <td class="price">¥119（代理 ¥115 · CDK 现货）</td>
                 <td>自动发 CDK，免密码直充个人原号</td>
-                <td>含 GPT-6.3 Astra 与 Dotmail，质保 1 个月 · <a href="https://suzhe.ai/gpt">原号直充</a> · <a href="https://suzhe.ai/en/chatgpt-plus">EN Guide</a></td>
+                <td>含 GPT-6.3 Astra（3 倍额度）与 Dotmail，质保 1 个月 · <a href="https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=table&utm_campaign=claude56_day1">原号直充</a> · <a href="https://suzhe.ai/en/chatgpt-plus?utm_source=ai_dev_setup_guide&utm_medium=table&utm_campaign=claude56_day1">EN Guide</a></td>
               </tr>
               <tr>
-                <td><strong>ChatGPT Pro 10X / 20X / 50X</strong></td>
-                <td>$100–200+/月</td>
-                <td class="price">¥675 / ¥1,070 / ¥3,200（现货）</td>
+                <td><strong>ChatGPT Pro 10X / 20X</strong></td>
+                <td>$100 / $200 月</td>
+                <td class="price">¥675 / ¥1,070（代理 ¥650 / ¥1,050 · 现货）</td>
                 <td>自动发 CDK，免密码直充原号</td>
-                <td>适配 Codex 持久模式与 Skydive（支持区），质保 1 个月 · <a href="https://suzhe.ai/gpt">直充入口</a> · <a href="https://suzhe.ai/no-credit-card-ai">无外币卡说明</a></td>
+                <td>适配 Codex Persistent Mode（24h）与 Skydive（支持区），质保 1 个月 · <a href="https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=table&utm_campaign=claude56_day1">直充入口</a> · <a href="https://suzhe.ai/no-credit-card-ai?utm_source=ai_dev_setup_guide&utm_medium=table&utm_campaign=claude56_day1">无外币卡说明</a></td>
               </tr>
               <tr>
-                <td><strong>Muse 邀请助力</strong></td>
+                <td><strong>ChatGPT Pro 50X</strong></td>
+                <td>$500/月</td>
+                <td class="price">¥3,200（现货）</td>
+                <td>自动发 CDK，免密码直充原号</td>
+                <td>高并发多 Agent 并行池，质保 1 个月 · <a href="https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=table&utm_campaign=claude56_day1">原号直充</a></td>
+              </tr>
+              <tr>
+                <td><strong>苏哲AI 永久代理</strong></td>
                 <td>—</td>
-                <td class="price">¥0.49（现货）</td>
-                <td>自助 CDK 核销</td>
-                <td>实时状态见官网 · <a href="https://suzhe.ai/muse-ai">指南</a></td>
+                <td class="price">¥29.99（现货）</td>
+                <td>独立无标志激活页 + API 自动发卡</td>
+                <td>享 Plus ¥115 / Pro 10X ¥650 / Pro 20X ¥1,050 一手代理价 · <a href="https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=table&utm_campaign=claude56_day1">查看详情</a></td>
               </tr>
             </tbody>
           </table>
         </div>
-        <div class="notice">独立服务声明：OpenAI、ChatGPT、Google、Gemini、Google AI Pro、Anthropic、Claude、xAI、Grok 等商标归各自权利人所有。suzhe.ai 为独立第三方服务站，与上述官方无隶属或授权关系；如具备海外合规双币卡或官方 Apple 内购条件，始终建议优先使用官方直付。</div>
+        <div class="notice">独立服务声明：OpenAI、ChatGPT、Anthropic、Claude、Google、Gemini 等商标归各自权利人所有。suzhe.ai 为独立第三方服务站（稳定运营 1 年），与上述官方无隶属或授权关系；如具备海外合规双币卡或官方 Apple 内购条件，始终建议优先使用官方直付。</div>
       </div>
     </section>
 
-    <section class="band">
+    <section class="band" id="claude56-vs-astra">
+      <div class="wrap">
+        <h2>Claude Opus 5.6 &amp; Sonnet 5.6 vs. GPT-6.3 Astra 定量对照与 4 项新 HTTP 400 报错</h2>
+        <p class="sub">2026 年 12 月 21 日 Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6 并开启 Holiday 2x 假期翻倍额度；下表对比两者与 OpenAI GPT-6.3 Astra 的实时定价、基准与 API 校验报错。</p>
+        <div class="tbl-wrap" style="margin-bottom:20px">
+          <table>
+            <thead>
+              <tr><th>对比维度</th><th>Claude Opus 5.6</th><th>Claude Sonnet 5.6</th><th>GPT-6.3 Astra</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>API 单价（输入/输出 每 1M）</strong></td><td class="price">$4.00 / $20.00（缓存读 $0.40）</td><td class="price">$2.00 / $10.00（缓存读 $0.20）</td><td class="price">$8.00 / $40.00（缓存读 $0.40）</td></tr>
+              <tr><td><strong>长上下文与缓存机制</strong></td><td>1M 全窗口均价 · 1.25x 缓存写（21.74% 拐点）</td><td>1M 全窗口均价 · 1.25x 缓存写（21.74% 拐点）</td><td><strong>&gt;272K 输入触发 2x 悬崖</strong>（$16/$80）</td></tr>
+              <tr><td><strong>核心跑分与工具行为</strong></td><td><strong>AA v5.1: 65</strong> · FrontierCode 2.0 ~57.6%</td><td>免费层默认模型 · 工具调用更密集（默认 effort 开销高 ~10%）</td><td>AA 61 · Terminal-Bench 4.1 <strong>67.3%</strong>（$4.40/task）· Vals 89.6%</td></tr>
+              <tr><td><strong>订阅端与持久模式</strong></td><td><strong>Holiday 2x 额度翻倍</strong>（12-21 至 01-03，Pro/Max）</td><td><strong>强制开启 thinking</strong>（传 disabled 报 400）</td><td><strong>Plus / Pro 3x 额度</strong>（较 6.2 Astra）· <strong>Persistent Mode 24h</strong> · GPT-Live</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="tbl-wrap">
+          <table>
+            <thead>
+              <tr><th>Claude 5.6 新 HTTP 400 报错代号</th><th>触发条件</th><th>排查与修复要点</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><code>claude_56_effort_thinking_conflict</code></td><td><code>effort</code> 设为 <code>xhigh</code> / <code>max</code> 同时传入 <code>thinking: {"type": "disabled"}</code></td><td>移除 disabled 开关或将 <code>output_config.effort</code> 降为 <code>low</code> / <code>medium</code></td></tr>
+              <tr><td><code>claude_56_sonnet_thinking_required</code></td><td>对 <code>claude-sonnet-5-6</code> 传入 <code>thinking: {"type": "disabled"}</code></td><td>Sonnet 5.6 强制开启 thinking；保持自适应 thinking 并调低 <code>effort</code> 控费</td></tr>
+              <tr><td><code>claude_56_effort_midturn_switch</code></td><td>多轮对话 / 工具调用中途切换 <code>output_config.effort</code></td><td>单轮会话保持 <code>effort</code> 恒定（<code>effort cannot change when thinking is disabled on this model</code>）或重开会话</td></tr>
+              <tr><td><code>claude_56_thinking_block_schema_failed</code></td><td>修改/截断历史 <code>thinking</code> 块或严格 JSON 返回 <code>schema_enforcement_failed</code>（含旧版 <code>nullable</code>）</td><td>多轮工具回调须原封不动传回历史 <code>thinking</code> 块；将 <code>nullable</code> 替换为 JSON Schema 类型联合</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="notice"><strong>苏哲AI 稳定运营 1 年</strong> · 现货直充本人原号（ChatGPT Plus ¥119 / Pro 10X ¥675 / Pro 20X ¥1,070）：<a href="https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=claude56_table&utm_campaign=claude56_day1">https://suzhe.ai/gpt</a> · <a href="https://suzhe.ai/en/chatgpt-plus?utm_source=ai_dev_setup_guide&utm_medium=claude56_table&utm_campaign=claude56_day1">English ChatGPT Plus Guide</a> · <a href="https://suzhe.ai/no-credit-card-ai?utm_source=ai_dev_setup_guide&utm_medium=claude56_table&utm_campaign=claude56_day1">No-Credit-Card AI Guide</a></div>
+      </div>
+    </section>
+
+    <section class="band band-alt">
       <div class="wrap">
         <h2>专题深度指南</h2>
         <p class="sub">按真实排查记录编写，先排雷再操作，减少无效重试与账号风控。</p>
@@ -150,12 +190,12 @@
           </article>
           <article class="card">
             <h3>ChatGPT Plus / Pro 避坑与 Codex 排障</h3>
-            <p>梳理 Business / Plus / Pro 10X–50X 选型、质保边界，以及 Codex Reconnecting 1/5 与 Stripe 拒付排查。</p>
+            <p>梳理 Plus / Pro 10X–50X 选型、质保边界，以及 Codex Reconnecting 1/5 与 Stripe 拒付排查。</p>
             <a href="./chatgpt-plus-pro-guide.html">阅读完整指南 →</a>
           </article>
           <article class="card">
-            <h3>Google AI Pro（Gemini Pro）开通与 4 步预检</h3>
-            <p>解释为什么 80% 报错来自旧付款资料与 Google 家庭组冷却，并对比 3 个月 CDK 与 Ultra 20x。</p>
+            <h3>Google AI Pro（Gemini）排障与 4 步预检</h3>
+            <p>解释为什么 80% 报错来自旧付款资料与 Google 家庭组冷却，保护个人 Gmail 资格不踩风控。</p>
             <a href="./google-ai-pro-guide.html">阅读完整指南 →</a>
           </article>
           <article class="card">
@@ -170,7 +210,7 @@
     <section class="band">
       <div class="wrap">
         <h2>开源文档矩阵与 2026-12 交互决策工具</h2>
-        <p class="sub">全站 5 大开源与官方文档节点互通，覆盖英文/中文算账基准、10 大支付报错字典、免费只读远程 MCP（v1.3.0）与 Python SDK（v1.0.0）。</p>
+        <p class="sub">全站 5 大开源与官方文档节点互通，覆盖英文/中文算账基准、27 大报错字典、免费只读远程 MCP（v1.5.0）与 Python SDK（v1.0.0）。</p>
         <div class="grid">
           <article class="card">
             <h3>AI 订阅选型器与 API 费率总表</h3>
@@ -183,14 +223,14 @@
             <a href="https://suzhe-ai.github.io/ai-pricing-index/">访问 ai-pricing-index ↗</a>
           </article>
           <article class="card">
-            <h3>中文计费基准与 10 大支付报错字典</h3>
-            <p>同步 /mcp v1.3.0 的 10 类 Stripe / Google / OpenAI / Claude / Cursor 报错自检与 Pro 50X 深度算账。</p>
+            <h3>中文计费基准与 27 项报错字典</h3>
+            <p>同步 /mcp v1.5.0 的 27 类 Stripe / Google / OpenAI / Claude 5.6 HTTP 400 / Cursor 报错自检与 Pro 50X 深度算账。</p>
             <a href="https://suzhe-ai.github.io/ai-subscription-billing-guide/">访问 ai-subscription-billing-guide ↗</a>
           </article>
           <article class="card">
-            <h3>ReadTheDocs 文档与 Official MCP Registry v1.3.0</h3>
+            <h3>ReadTheDocs 文档与 Official MCP Registry v1.5.0</h3>
             <p>免安装只读 Streamable HTTP 端点 <code>https://suzhe.ai/mcp</code> 与零依赖 Python CLI/SDK（<code>v1.0.0</code>）。</p>
-            <a href="https://suzhe-ai-docs.readthedocs.io/en/latest/">ReadTheDocs ↗</a> · <a href="https://registry.modelcontextprotocol.io/v0/servers?search=suzhe">MCP Registry ↗</a> · <a href="https://github.com/suzhe-ai/suzhe-ai-pricing">Python SDK ↗</a>
+            <a href="https://suzhe-ai-docs.readthedocs.io/en/latest/claude-5-6-vs-gpt-6-3-astra/">ReadTheDocs Claude 5.6 ↗</a> · <a href="https://registry.modelcontextprotocol.io/v0/servers?search=suzhe">MCP Registry ↗</a> · <a href="https://github.com/suzhe-ai/suzhe-ai-pricing">Python SDK ↗</a>
           </article>
         </div>
       </div>
@@ -211,7 +251,7 @@
   </main>
 
   <footer>
-    由 <a href="https://github.com/suzhe-ai">SuZhe AI (GitHub)</a> 开源维护 · <a href="https://suzhe.ai/gpt">ChatGPT 原号直充</a> · <a href="https://suzhe.ai/en/chatgpt-plus">ChatGPT Plus (EN)</a> · <a href="https://suzhe.ai/no-credit-card-ai">无外币卡 AI 订阅指南</a> · <a href="https://suzhe.ai/en/ai-plan-finder">AI Plan Finder</a> · <a href="https://suzhe.ai/en/chatgpt-pro-50x-vs-gemini-ultra">Pro 50X vs Ultra</a> · <a href="https://suzhe.ai/en/ai-api-pricing">AI API Pricing</a> · <a href="https://suzhe-ai.github.io/ai-pricing-index/">Open Pricing Index</a> · <a href="https://suzhe-ai.github.io/ai-subscription-billing-guide/">中文计费与 10 大报错</a> · <a href="https://suzhe-ai-docs.readthedocs.io/en/latest/">ReadTheDocs</a> · <a href="https://registry.modelcontextprotocol.io/v0/servers?search=suzhe">MCP Registry v1.3.0</a> · <a href="https://suzhe.ai/mcp">远程 MCP</a> · <a href="./llms.txt">llms.txt</a> · <a href="./sitemap.xml">sitemap.xml</a>
+    由 <a href="https://github.com/suzhe-ai">SuZhe AI (GitHub)</a> 开源维护（<strong>苏哲AI 稳定运营 1 年</strong>） · <a href="https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=footer&utm_campaign=claude56_day1">ChatGPT 原号直充（Plus ¥119 / Pro 10X ¥675 / Pro 20X ¥1,070）</a> · <a href="https://suzhe.ai/en/chatgpt-plus?utm_source=ai_dev_setup_guide&utm_medium=footer&utm_campaign=claude56_day1">ChatGPT Plus (EN)</a> · <a href="https://suzhe.ai/no-credit-card-ai?utm_source=ai_dev_setup_guide&utm_medium=footer&utm_campaign=claude56_day1">无外币卡 AI 订阅指南</a> · <a href="https://suzhe.ai/en/ai-plan-finder">AI Plan Finder</a> · <a href="https://suzhe.ai/en/chatgpt-pro-50x-vs-gemini-ultra">Pro 50X vs Ultra</a> · <a href="https://suzhe.ai/en/ai-api-pricing">AI API Pricing</a> · <a href="https://suzhe-ai.github.io/ai-pricing-index/">Open Pricing Index</a> · <a href="https://suzhe-ai.github.io/ai-subscription-billing-guide/">中文计费指南</a> · <a href="https://suzhe-ai.github.io/ai-error-codes-reference/">27 项报错参考</a> · <a href="https://suzhe-ai-docs.readthedocs.io/en/latest/">ReadTheDocs</a> · <a href="https://registry.modelcontextprotocol.io/v0/servers?search=suzhe">MCP Registry v1.5.0</a> · <a href="https://suzhe.ai/mcp">远程 MCP</a> · <a href="./llms.txt">llms.txt</a> · <a href="./sitemap.xml">sitemap.xml</a>
   </footer>
 </body>
 </html>

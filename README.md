@@ -36,14 +36,19 @@
 
 ## 2. 2026 主流 AI 会员横向对比 / 2026 AI Plan Comparison
 
-| 产品与档位 | 官方月费参考 | 免密码自助参考（实时价以官网接口为准） | 适用核心场景 | 详细对比 |
+| 产品与档位（现货主推） | 官方月费参考 | 免密码自助参考（苏哲AI 稳定运营 1 年） | 适用核心场景 | 详细对比 |
 | --- | --- | --- | --- | --- |
-| **Gemini Pro (Google AI Pro)** | `$19.99/月` | 3 个月自助 CDK（充自己 Google 号，含 5 TB 云空间） | 最高性价比旗舰多模态 + Antigravity + 5 TB 网盘 | [价格实测 (/gemini-pro-price)](https://suzhe.ai/gemini-pro-price) · [EN](https://suzhe.ai/en/gemini-pro-price) |
-| **ChatGPT Business 席位** | `$25–30/月` | 免密码官方发邀入座，低门槛体验团队工作区 | 预算优先的日常对话与办公协作 | [代充对比 (/chatgpt-daichong)](https://suzhe.ai/chatgpt-daichong) · [EN](https://suzhe.ai/en/chatgpt-daichong) |
-| **ChatGPT Plus (1 个月)** | `$20/月` | 自动发 CDK，激活页免密码直充原号，质保 1 个月 | 保留个人历史记录、记忆与 Codex 日常开发 | [开通指南 (/chatgpt-plus)](https://suzhe.ai/chatgpt-plus) |
-| **ChatGPT Pro 10X / 20X** | `$100–200/月` | 自动发 CDK，免密码直充原号，质保 1 个月 | 重度工程编程、深度推理与高频 Codex | [横评 (/ai-compare)](https://suzhe.ai/ai-compare) · [EN](https://suzhe.ai/en/ai-compare) |
-| **Gemini Ultra 20x (1 个月)** | `$99.99+/月` | 专属家庭组个人独享，质保 7 天 | Veo / Flow 重度视频生成与超高开发配额 | [价格实测 (/gemini-pro-price)](https://suzhe.ai/gemini-pro-price) |
-| **Claude Max / Grok Plus–Super** | `$8–200/月` | 免密码卡密核销，附纯净节点防封指南 | 复杂工程代码 / X 实时热点与图像视频 | [防封指南 (/claude-grok-guide)](https://suzhe.ai/claude-grok-guide) · [EN](https://suzhe.ai/en/claude-grok-guide) |
+| **ChatGPT Plus (1 个月)** | `$20/月` | **¥119（代理 ¥115 · CDK 现货）** | GPT-6.3 Astra（3× 额度）+ Dotmail，保留个人历史记忆 | [原号直充 (/gpt)](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme&utm_campaign=claude56_day1) · [EN](https://suzhe.ai/en/chatgpt-plus?utm_source=ai_dev_setup_guide&utm_medium=readme&utm_campaign=claude56_day1) |
+| **ChatGPT Pro 10X / 20X** | `$100–200/月` | **¥675 / ¥1,070（代理 ¥650 / ¥1,050 · 现货）** | Codex Persistent Mode (24h)、深度推理与 Skydive | [原号直充 (/gpt)](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme&utm_campaign=claude56_day1) · [无卡指南](https://suzhe.ai/no-credit-card-ai?utm_source=ai_dev_setup_guide&utm_medium=readme&utm_campaign=claude56_day1) |
+| **ChatGPT Pro 50X** | `$500/月` | **¥3,200（CDK 现货）** | 高并发多 Agent 并行池，规避 >272K 2× API 悬崖 | [原号直充 (/gpt)](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme&utm_campaign=claude56_day1) |
+
+### Claude Opus 5.6 & Sonnet 5.6 vs. GPT-6.3 Astra 速查（2026-12-22）
+
+| 维度 | Claude Opus 5.6 | Claude Sonnet 5.6 | GPT-6.3 Astra |
+| --- | --- | --- | --- |
+| **API 单价（每 1M）** | `$4.00 / $20.00` | `$2.00 / $10.00` | `$8.00 / $40.00`（`>272K` 触发 `2×` 悬崖 `$16/$80`） |
+| **核心指标 / 特性** | AA v5.1 **65** · Holiday **2×**（12-21 至 01-03） | 免费层默认模型 · 强制开启 thinking | Plus/Pro **3×** 额度 · **Persistent Mode 24h** |
+| **4 项新 HTTP 400 报错** | `claude_56_effort_thinking_conflict` · `claude_56_effort_midturn_switch` | `claude_56_sonnet_thinking_required` · `claude_56_thinking_block_schema_failed` | 完整报错字典见 [ai-error-codes-reference](https://suzhe-ai.github.io/ai-error-codes-reference/) |
 
 > 实时价格与现货状态由公开页面同步：[全部商品目录（中）](https://suzhe.ai/catalog) · [Full Catalog (EN)](https://suzhe.ai/en/catalog) · [Каталог (RU)](https://suzhe.ai/ru/catalog) · [日本語](https://suzhe.ai/ja/catalog) · [한국어](https://suzhe.ai/ko/catalog)。
 >
@@ -63,7 +68,7 @@
 
 ## 4. 免费在线工具与开源项目 / Free Tools & Open Source
 
-- **[`suzhe-ai/ai-pricing-mcp` (`v1.3.0`)](https://github.com/suzhe-ai/ai-pricing-mcp)** — 零依赖只读 MCP 服务器（[Official MCP Registry `io.github.suzhe-ai/ai-pricing-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=suzhe)），支持免安装远程 Streamable HTTP [`https://suzhe.ai/mcp`](https://suzhe.ai/mcp)（含 `pro50x` 算账预设与 10 大报错分诊）。
+- **[`suzhe-ai/ai-pricing-mcp` (`v1.5.0`)](https://github.com/suzhe-ai/ai-pricing-mcp)** — 零依赖只读 MCP 服务器（[Official MCP Registry `io.github.suzhe-ai/ai-pricing-mcp`](https://registry.modelcontextprotocol.io/v0/servers?search=suzhe)），支持免安装远程 Streamable HTTP [`https://suzhe.ai/mcp`](https://suzhe.ai/mcp)（覆盖 **17** 款模型含 Claude 5.6 与 **27** 项报错分诊）。
 - **[`suzhe-ai/suzhe-ai-pricing` (`v1.0.0`)](https://github.com/suzhe-ai/suzhe-ai-pricing)** — 零依赖 Python CLI & SDK，离线 6 旗舰 Token 算账 + 15 分钟服务健康探测。
 - **[`suzhe-ai/suzhe-ui`](https://github.com/suzhe-ai/suzhe-ui)** — 将 `suzhe.ai` 实战打磨的极简网页设计方法封装为开源 Claude Skill（极简层级、拒绝视觉拥挤、全端流畅）。
 - **[`suzhe-ai/suzhe-graphite`](https://github.com/suzhe-ai/suzhe-graphite)** — Google Antigravity 暗色界面增强层与实测渲染性能优化。

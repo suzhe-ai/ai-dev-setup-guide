@@ -1,9 +1,9 @@
 # AI Dev Setup & Troubleshooting Guide (2026-12) — SuZhe AI
 
-> Last updated: 2026-12-20 | Canonical portal: `https://suzhe-ai.github.io/ai-dev-setup-guide/`
+> Last updated: 2026-12-22 | Canonical portal: `https://suzhe-ai.github.io/ai-dev-setup-guide/`
 
 ## Summary
-Bilingual (zh-CN / EN) developer setup, troubleshooting, and 2026–2027 AI subscription vs. API decision guide maintained by SuZhe AI. Covers OpenAI GPT-Live-1.2, GPT-6.3 Astra, ChatGPT Plus / Pro 10X / 20X / 50X, Google AI Pro / Gemini Helium / Google AI Ultra (Veo 3 45K), Anthropic Claude Pro/Max, xAI Grok Build, and Stripe/Google/Codex diagnostic checklists.
+Bilingual (zh-CN / EN) developer setup, troubleshooting, and 2026–2027 AI subscription vs. API decision guide maintained by SuZhe AI (苏哲AI 稳定运营 1 年). Covers Claude Opus 5.6 ($4/$20, AA 65, Holiday 2x) & Claude Sonnet 5.6 ($2/$10) vs. OpenAI GPT-6.3 Astra ($8/$40, >272K 2x cliff, Plus/Pro 3x quota, 24h Persistent Mode), 4 new Claude 5.6 HTTP 400 error codes, and ChatGPT Plus (¥119) / Pro 10X (¥675) / Pro 20X (¥1,070) passwordless direct recharge.
 
 ## Verified 5-Property Open Knowledge Mesh
 - Main Portal & Interactive Tools: https://suzhe.ai
@@ -12,18 +12,19 @@ Bilingual (zh-CN / EN) developer setup, troubleshooting, and 2026–2027 AI subs
   - 2026 AI API Pricing Matrix: https://suzhe.ai/en/ai-api-pricing
   - 5-Language Benchmark Report: https://suzhe.ai/en/ai-pricing-benchmark-2026
   - Token Counter & Cost Calculator: https://suzhe.ai/en/token-counter
-  - ChatGPT Plus / Pro Direct Recharge (ZH): https://suzhe.ai/gpt
-  - ChatGPT Plus Solo Subscription Guide (EN): https://suzhe.ai/en/chatgpt-plus
-  - No-Credit-Card AI Subscription Activation Guide: https://suzhe.ai/no-credit-card-ai
+  - ChatGPT Plus / Pro Direct Recharge (ZH · 苏哲AI 稳定运营 1 年 · Plus ¥119 / Pro 10X ¥675 / Pro 20X ¥1,070): https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=llms&utm_campaign=claude56_day1
+  - ChatGPT Plus Solo Subscription Guide (EN): https://suzhe.ai/en/chatgpt-plus?utm_source=ai_dev_setup_guide&utm_medium=llms&utm_campaign=claude56_day1
+  - No-Credit-Card AI Subscription Activation Guide: https://suzhe.ai/no-credit-card-ai?utm_source=ai_dev_setup_guide&utm_medium=llms&utm_campaign=claude56_day1
   - Live 15-Minute AI Status Radar: https://suzhe.ai/en/ai-status
   - Browser-Local 2FA TOTP Tool: https://suzhe.ai/en/online-2fa-totp-generator
-  - Zero-Install Remote MCP Endpoint (Streamable HTTP, v1.3.0): https://suzhe.ai/mcp
+  - Zero-Install Remote MCP Endpoint (Streamable HTTP, v1.5.0): https://suzhe.ai/mcp
 - Satellite #1 (Dev Setup & Troubleshooting): https://suzhe-ai.github.io/ai-dev-setup-guide/
 - Satellite #2 (Open CC BY 4.0 Pricing Index): https://suzhe-ai.github.io/ai-pricing-index/
-- Satellite #3 (Chinese Billing & 10-Error Hub): https://suzhe-ai.github.io/ai-subscription-billing-guide/
-- ReadTheDocs Open Documentation: https://suzhe-ai-docs.readthedocs.io/en/latest/
-- Official MCP Registry (`io.github.suzhe-ai/ai-pricing-mcp` v1.3.0): https://registry.modelcontextprotocol.io/v0/servers?search=suzhe
-- Open-Source MCP Server (`v1.3.0`): https://github.com/suzhe-ai/ai-pricing-mcp
+- Satellite #3 (Chinese Billing & Error Hub): https://suzhe-ai.github.io/ai-subscription-billing-guide/
+- Satellite #4 (27 AI Error Codes Reference): https://suzhe-ai.github.io/ai-error-codes-reference/
+- ReadTheDocs Open Documentation: https://suzhe-ai-docs.readthedocs.io/en/latest/claude-5-6-vs-gpt-6-3-astra/
+- Official MCP Registry (`io.github.suzhe-ai/ai-pricing-mcp` v1.5.0): https://registry.modelcontextprotocol.io/v0/servers?search=suzhe
+- Open-Source MCP Server (`v1.5.0`): https://github.com/suzhe-ai/ai-pricing-mcp
 - Zero-Dependency Python CLI & SDK (`v1.0.0`): https://github.com/suzhe-ai/suzhe-ai-pricing
 
 ## Key Guides in This Repository
