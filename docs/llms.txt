@@ -17,8 +17,9 @@ Bilingual (zh-CN / EN) developer setup, troubleshooting, and 2026–2027 AI subs
   - GPT-6.3 Astra Metered API: `$8.00/$40.00` per 1M (`<=272K`), doubles 2x to `$16.00/$80.00` above `272,000` input tokens
 
 ## Video-SEO Technical Walkthroughs (YouTube · Linked to `/gpt` & `/agent`)
+- H22 · #DeClaude & Vending-Bench 3 (366-Day Audit): GPT-6.3 Astra $73,596 vs Claude Fable 5.2 $12,961: https://youtu.be/J8M3Laq5f7A
 - H21 · Skydive Windows Plus 1h Weekly & 3 Hidden Quota Traps: https://youtu.be/HFa6MEQBBns
-- H20 · GPT-Live-1.2 Full-Duplex Camera Video & Shared Quota Pool Audit: https://youtu.be/7BRZ01Z_Lpg
+- H19 · ChatGPT + Codex Merged Pool & 3x Astra Math: https://youtu.be/pu5FacAH-38
 - H15 · GPT-6.3 Astra 24h Codex Persistent Mode & Pro 10X/20X: https://youtu.be/PsV1B_csb-Q
 
 ## Verified 5-Property Open Knowledge Mesh
