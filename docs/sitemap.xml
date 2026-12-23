@@ -2,8 +2,23 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://suzhe-ai.github.io/ai-dev-setup-guide/</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://suzhe-ai.github.io/ai-dev-setup-guide/sol-retirement-claude56-astra-video-seo.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.98</priority>
+  </url>
+  <url>
+    <loc>https://suzhe-ai.github.io/ai-dev-setup-guide/ja/chatgpt-japan-3ds-fraud-bandle-guide-2026.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.96</priority>
+  </url>
+  <url>
+    <loc>https://suzhe-ai.github.io/ai-dev-setup-guide/ko/chatgpt-korea-dcc-inapp-markup-guide-2026.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <priority>0.96</priority>
   </url>
   <url>
     <loc>https://suzhe-ai.github.io/ai-dev-setup-guide/gpt-live-12-and-gemini-helium.html</loc>

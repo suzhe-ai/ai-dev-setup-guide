@@ -1,6 +1,6 @@
 # AI Dev Setup & Troubleshooting Guide (2026-12) — SuZhe AI
 
-> Last updated: 2026-12-22 | Canonical portal: `https://suzhe-ai.github.io/ai-dev-setup-guide/`
+> Last updated: 2026-12-23 | Canonical portal: `https://suzhe-ai.github.io/ai-dev-setup-guide/`
 
 ## Summary
 Bilingual (zh-CN / EN) developer setup, troubleshooting, and 2026–2027 AI subscription vs. API decision guide maintained by SuZhe AI (苏哲AI 稳定运营 1 年). Covers Claude Opus 5.6 ($4/$20, AA 65, Holiday 2x) & Claude Sonnet 5.6 ($2/$10) vs. OpenAI GPT-6.3 Astra ($8/$40, >272K 2x cliff, Plus/Pro 3x quota, 24h Persistent Mode), 4 new Claude 5.6 HTTP 400 error codes, and ChatGPT Plus (¥119) / Pro 10X (¥675) / Pro 20X (¥1,070) passwordless direct recharge.
@@ -13,6 +13,8 @@ Bilingual (zh-CN / EN) developer setup, troubleshooting, and 2026–2027 AI subs
   - 5-Language Benchmark Report: https://suzhe.ai/en/ai-pricing-benchmark-2026
   - Token Counter & Cost Calculator: https://suzhe.ai/en/token-counter
   - ChatGPT Plus / Pro Direct Recharge (ZH · 苏哲AI 稳定运营 1 年 · Plus ¥119 / Pro 10X ¥675 / Pro 20X ¥1,070): https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=llms&utm_campaign=claude56_day1
+  - Permanent Agent & White-Label API (¥29.99 · Plus ¥115 / Pro 10X ¥650 / Pro 20X ¥1,050): https://suzhe.ai/agent?utm_source=ai_dev_setup_guide&utm_medium=llms&utm_campaign=sol_claude56_astra_20261223
+  - ChatGPT Plus Solo Guide (JA / KO): https://suzhe.ai/ja/chatgpt-plus · https://suzhe.ai/ko/chatgpt-plus
   - ChatGPT Plus Solo Subscription Guide (EN): https://suzhe.ai/en/chatgpt-plus?utm_source=ai_dev_setup_guide&utm_medium=llms&utm_campaign=claude56_day1
   - No-Credit-Card AI Subscription Activation Guide: https://suzhe.ai/no-credit-card-ai?utm_source=ai_dev_setup_guide&utm_medium=llms&utm_campaign=claude56_day1
   - Live 15-Minute AI Status Radar: https://suzhe.ai/en/ai-status
@@ -28,6 +30,9 @@ Bilingual (zh-CN / EN) developer setup, troubleshooting, and 2026–2027 AI subs
 - Zero-Dependency Python CLI & SDK (`v1.1.0`): https://github.com/suzhe-ai/suzhe-ai-pricing
 
 ## Key Guides in This Repository
+- https://suzhe-ai.github.io/ai-dev-setup-guide/sol-retirement-claude56-astra-video-seo.html
+- https://suzhe-ai.github.io/ai-dev-setup-guide/ja/chatgpt-japan-3ds-fraud-bandle-guide-2026.html
+- https://suzhe-ai.github.io/ai-dev-setup-guide/ko/chatgpt-korea-dcc-inapp-markup-guide-2026.html
 - https://suzhe-ai.github.io/ai-dev-setup-guide/gpt-live-12-and-gemini-helium.html
 - https://suzhe-ai.github.io/ai-dev-setup-guide/gpt-6-3-astra-skydive-guide.html
 - https://suzhe-ai.github.io/ai-dev-setup-guide/chatgpt-plus-pro-guide.html

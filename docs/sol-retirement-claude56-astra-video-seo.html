@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="msvalidate.01" content="AF6DAA3E4FF143AD957E57E4B949A0F9" />
+  <title>Dec 23 GPT-5.6 Sol Retirement, Claude 5.6 HTTP 400 / ramp_limit_exceeded &amp; GPT-6.3 Astra 272K Cliff Video-SEO · SuZhe AI</title>
+  <meta name="description" content="Dec 23, 2026 Video-SEO hub: GPT-5.6 Sol retirement migration, Claude 5.6 HTTP 400 &amp; 429 ramp_limit_exceeded fixes, and GPT-6.3 Astra 3x quota, 24h Persistent Mode &amp; 272K 2x cliff math with embedded YouTube &amp; Bilibili breakdowns linked to /gpt and /agent." />
+  <meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large" />
+  <link rel="canonical" href="https://suzhe-ai.github.io/ai-dev-setup-guide/sol-retirement-claude56-astra-video-seo.html" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Dec 23 GPT-5.6 Sol Retirement, Claude 5.6 Errors &amp; GPT-6.3 Astra Video-SEO Guide" />
+  <meta property="og:url" content="https://suzhe-ai.github.io/ai-dev-setup-guide/sol-retirement-claude56-astra-video-seo.html" />
+  <meta property="article:modified_time" content="2026-12-23" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"Dec 23 GPT-5.6 Sol Retirement, Claude 5.6 HTTP 400 / ramp_limit_exceeded & GPT-6.3 Astra 272K Cliff Video-SEO Guide","datePublished":"2026-12-23","dateModified":"2026-12-23","inLanguage":["en","zh-CN"],"author":{"@type":"Organization","name":"SuZhe AI","url":"https://suzhe.ai/gpt"},"mainEntityOfPage":"https://suzhe-ai.github.io/ai-dev-setup-guide/sol-retirement-claude56-astra-video-seo.html"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"ChatGPT and Codex Shared Quota Pool + GPT-6.3 Astra 3x Quota Breakdown","description":"Engineering walkthrough of GPT-6.3 Astra 3x quota, 24h Codex Persistent Mode, and passwordless direct top-up at suzhe.ai/gpt.","embedUrl":"https://www.youtube.com/embed/pu5FacAH-38","contentUrl":"https://youtu.be/pu5FacAH-38","uploadDate":"2026-12-20"}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What replaces GPT-5.6 Sol on December 23, 2026?","acceptedAnswer":{"@type":"Answer","text":"GPT-6.3 Astra replaces retiring GPT-5.6 Sol workflows with 3x Plus/Pro subscription quota, native audio/video inputs, and 24-hour Codex Persistent Mode. On metered APIs, input above 272K tokens triggers a 2x price cliff ($16/$80 per 1M), making Pro 10X (¥675) or Pro 20X (¥1,070) predictable for sustained loops."}},{"@type":"Question","name":"Why does Claude 5.6 return HTTP 400 or 429 ramp_limit_exceeded?","acceptedAnswer":{"@type":"Answer","text":"Claude Sonnet 5.6 requires thinking enabled and Opus 5.6 rejects mid-turn effort switches or altered thinking blocks with HTTP 400, while sudden traffic spikes on Opus 5.6 Fast Mode (2.5x tier) trigger HTTP 429 ramp_limit_exceeded."}}]}</script>
+  <style>
+    :root{--bg:#ffffff;--bg-alt:#f5f5f7;--ink:#1d1d1f;--muted:#6e6e73;--line:#d2d2d7;--blue:#0071e3;--ok:#1d7d3a;--mono:"SF Mono",ui-monospace,Menlo,Consolas,monospace;--font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Inter","PingFang SC","Microsoft YaHei",sans-serif}
+    *{box-sizing:border-box}
+    body{margin:0;font:400 16px/1.68 var(--font);background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased}
+    a{color:var(--blue);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.9);backdrop-filter:blur(14px);border-bottom:1px solid rgba(0,0,0,.08)}
+    .nav-in{max-width:980px;margin:0 auto;padding:0 20px;height:52px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+    .brand{font-weight:600;color:var(--ink);font-size:15px;white-space:nowrap}
+    .nav-links{display:flex;gap:16px;font-size:13.5px;overflow-x:auto}
+    .nav-links a{color:var(--muted);white-space:nowrap}
+    main{max-width:980px;margin:0 auto;padding:48px 20px 64px}
+    .meta{font-size:13px;color:var(--ok);font-weight:600;margin-bottom:10px}
+    h1{margin:0 0 18px;font-size:clamp(26px,4vw,38px);line-height:1.18;letter-spacing:-.02em;text-wrap:balance}
+    h2{margin:36px 0 12px;font-size:22px;line-height:1.3}
+    p{margin:0 0 16px}
+    .box{background:var(--bg-alt);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:18px 0}
+    .vgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:16px;margin:18px 0}
+    .vcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px}
+    .vcard iframe{width:100%;height:220px;border:0;border-radius:10px;background:#000}
+    .vcard p{margin:0 0 10px;font-size:14px}
+    .tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;margin:20px 0}
+    table{width:100%;border-collapse:collapse;font-size:14.5px;min-width:660px}
+    th,td{padding:13px 15px;text-align:left;border-bottom:1px solid #ececef;vertical-align:top}
+    th{background:var(--bg-alt);font-size:13px;color:var(--muted)}
+    tr:last-child td{border-bottom:none}
+    code{font-family:var(--mono);font-size:13px}
+    .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin:20px 0}
+    .cta{display:inline-flex;padding:11px 22px;border-radius:980px;background:var(--blue);color:#fff;font-weight:600;font-size:14.5px}
+    .cta-sec{display:inline-flex;padding:11px 22px;border-radius:980px;background:var(--bg-alt);color:var(--ink);font-weight:500;font-size:14.5px}
+    footer{max-width:980px;margin:0 auto;padding:24px 20px 48px;font-size:13px;color:var(--muted);border-top:1px solid #ececef}
+  </style>
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-in">
+      <a class="brand" href="./">← Back to 2026 Setup Guide</a>
+      <nav class="nav-links">
+        <a href="https://suzhe.ai/gpt">GPT Direct Top-Up ↗</a>
+        <a href="https://suzhe.ai/agent">Permanent Agent API ↗</a>
+        <a href="https://suzhe-ai-docs.readthedocs.io/en/latest/sol-retirement-claude56-astra-video-seo/">ReadTheDocs ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="meta">Verified Dec 23, 2026 · Video-SEO Hub · SuZhe AI (1 Year Stable Operation)</div>
+    <h1>Dec 23 GPT-5.6 "Sol" Retirement, Claude 5.6 HTTP 400 / <code>ramp_limit_exceeded</code> &amp; GPT-6.3 Astra 272K Cliff</h1>
+    <p class="box"><strong>Direct Answer:</strong> On <strong>December 23, 2026</strong>, OpenAI retires <strong>GPT-5.6 "Sol"</strong> while <strong>GPT-6.3 Astra</strong> delivers <strong>3x Plus/Pro quota</strong>, native audio/video, and <strong>24h Codex Persistent Mode</strong>—yet metered APIs double from <code>$8/$40</code> to <code>$16/$80</code> above <strong>272K input tokens</strong>. Meanwhile, Anthropic <strong>Claude Opus 5.6 / Sonnet 5.6</strong> enforces strict <strong>HTTP 400</strong> thinking/schema validation plus <strong><code>429 ramp_limit_exceeded</code></strong> on Fast Mode bursts. Cap monthly variance via passwordless Session top-up on your own account (<a href="https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=video_seo&utm_campaign=sol_claude56_astra_20261223"><code>suzhe.ai/gpt</code></a> · Plus ¥119 / Pro 10X ¥675 / Pro 20X ¥1,070) or white-label API resale (<a href="https://suzhe.ai/agent?utm_source=ai_dev_setup_guide&utm_medium=video_seo&utm_campaign=sol_claude56_astra_20261223"><code>suzhe.ai/agent</code></a> · ¥29.99 permanent).</p>
+
+    <div class="cta-row">
+      <a class="cta" href="https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=video_seo&utm_campaign=sol_claude56_astra_20261223">ChatGPT Plus / Pro 原号直充 (/gpt) ↗</a>
+      <a class="cta-sec" href="https://suzhe.ai/agent?utm_source=ai_dev_setup_guide&utm_medium=video_seo&utm_campaign=sol_claude56_astra_20261223">永久代理 · 独立激活页与 API (/agent) ↗</a>
+    </div>
+
+    <h2>1. Embedded Video-SEO Walkthroughs (YouTube &amp; Bilibili · Linked to <code>/gpt</code>)</h2>
+    <div class="vgrid">
+      <div class="vcard">
+        <p><strong>YouTube · ChatGPT &amp; Codex Shared Pool + Astra 3x</strong> (<a href="https://youtu.be/pu5FacAH-38">Watch ↗</a>)</p>
+        <iframe src="https://www.youtube.com/embed/pu5FacAH-38" title="ChatGPT and Codex Shared Quota Pool" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="vcard">
+        <p><strong>YouTube · GPT-6.3 Astra 24h Persistent Mode</strong> (<a href="https://youtu.be/PsV1B_csb-Q">Watch ↗</a>)</p>
+        <iframe src="https://www.youtube.com/embed/PsV1B_csb-Q" title="GPT-6.3 Astra 24h Codex Persistent Mode" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+      <div class="vcard">
+        <p><strong>Bilibili · 硬核为什么 19：合并额度池实拆</strong>（<a href="https://www.bilibili.com/video/BV1bMU4zaECi">B站原片 ↗</a>）</p>
+        <iframe src="https://player.bilibili.com/player.html?bvid=BV1bMU4zaECi&autoplay=0" title="Bilibili BV1bMU4zaECi" allowfullscreen></iframe>
+      </div>
+      <div class="vcard">
+        <p><strong>Bilibili · 硬核为什么 15：Astra 24h 持久模式</strong>（<a href="https://www.bilibili.com/video/BV155CmznEnt">B站原片 ↗</a>）</p>
+        <iframe src="https://player.bilibili.com/player.html?bvid=BV155CmznEnt&autoplay=0" title="Bilibili BV155CmznEnt" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <h2>2. GPT-5.6 Sol Retirement vs. GPT-6.3 Astra &amp; Claude 5.6 Engineering Matrix</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Dimension</th><th>GPT-5.6 Sol (Retiring Dec 23)</th><th>GPT-6.3 Astra (Plus / Pro Pool)</th><th>GPT-6.3 Astra Raw API</th><th>Claude Opus 5.6 / Sonnet 5.6</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Lifecycle Status</strong></td><td>Retiring Dec 23, 2026</td><td>Active · <strong>3x quota</strong> vs. 6.2 + <strong>24h Persistent Mode</strong></td><td>Active Responses / Codex API</td><td>Active · <strong>Holiday 2x</strong> (Dec 21–Jan 3)</td></tr>
+          <tr><td><strong>Token Rate / Cliff</strong></td><td>Legacy route sunset</td><td>Fixed monthly ceiling (no token surprise)</td><td><code>$8/$40</code> → <strong><code>$16/$80</code></strong> above <code>272K</code> input</td><td>Opus <code>$4/$20</code> · Sonnet <code>$2/$10</code> (<code>1.25x</code> write, <code>21.74%</code> floor)</td></tr>
+          <tr><td><strong>Error &amp; Rate Behavior</strong></td><td>Deprecation errors</td><td>Plus 5h shared window tight on 24h runs; Pro 10X/20X lifts 5h cap</td><td>Quadratic multi-turn context growth across 30+ steps</td><td>4 HTTP <code>400</code> rules + <code>429 ramp_limit_exceeded</code> on Fast Mode</td></tr>
+          <tr><td><strong>Direct Exit</strong></td><td>Migrate to Astra</td><td><a href="https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=video_seo&utm_campaign=sol_claude56_astra_20261223">Plus ¥119 / Pro 10X ¥675 / Pro 20X ¥1,070</a></td><td>Compact at <code>240K</code> or switch to Pro pool</td><td><a href="https://suzhe.ai/agent?utm_source=ai_dev_setup_guide&utm_medium=video_seo&utm_campaign=sol_claude56_astra_20261223">Reseller API &amp; White-Label (/agent · ¥29.99)</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3. Claude 5.6 HTTP 400 &amp; <code>429 ramp_limit_exceeded</code> Triage Table</h2>
+    <div class="tbl-wrap">
+      <table>
+        <thead>
+          <tr><th>Code / Status</th><th>Trigger Condition</th><th>Remediation</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><code>claude_56_effort_thinking_conflict</code> (400)</td><td><code>effort</code> = <code>xhigh</code>/<code>max</code> with <code>thinking: {"type": "disabled"}</code></td><td>Remove disabled thinking or lower effort to <code>low</code>/<code>medium</code></td></tr>
+          <tr><td><code>claude_56_sonnet_thinking_required</code> (400)</td><td><code>thinking: {"type": "disabled"}</code> on <code>claude-sonnet-5-6</code></td><td>Keep adaptive thinking enabled and tune effort</td></tr>
+          <tr><td><code>claude_56_effort_midturn_switch</code> (400)</td><td>Changing <code>output_config.effort</code> mid-conversation</td><td>Pin one effort per thread or open a fresh session</td></tr>
+          <tr><td><code>claude_56_thinking_block_schema_failed</code> (400)</td><td>Altering historical <code>thinking</code> blocks or legacy <code>nullable</code> schema</td><td>Replay thinking blocks verbatim; use JSON Schema type unions</td></tr>
+          <tr><td><code>ramp_limit_exceeded</code> (429)</td><td>Sudden traffic burst into Opus 5.6 Fast Mode (<code>2.5x</code> tier)</td><td>Smooth concurrency ramp or route long loops to ChatGPT Pro 10X/20X</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="box">
+      <strong>Dual-Core Official Exits (Zero Password Sharing · OpenAI Article 9106926 Compliant):</strong>
+      <ul>
+        <li><strong>Individual / Team Direct Top-Up (<code>/gpt</code>):</strong> <a href="https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=video_seo&utm_campaign=sol_claude56_astra_20261223">https://suzhe.ai/gpt</a> — Plus ¥119, Pro 10X ¥675, Pro 20X ¥1,070, Pro 50X ¥3,200 (1–3 min Session top-up, Alipay/WeChat/USDT, 1-month pro-rata drop warranty excluding policy bans).</li>
+        <li><strong>Permanent Agent &amp; API Resale (<code>/agent</code>):</strong> <a href="https://suzhe.ai/agent?utm_source=ai_dev_setup_guide&utm_medium=video_seo&utm_campaign=sol_claude56_astra_20261223">https://suzhe.ai/agent</a> — ¥29.99 permanent membership with zero-branding activation pages and REST API wholesale pricing (Plus ¥115, Pro 10X ¥650, Pro 20X ¥1,050).</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer>SuZhe AI Open Troubleshooting Hub · 1 Year Stable Operation · <a href="https://suzhe.ai/gpt">suzhe.ai/gpt</a> · <a href="https://suzhe.ai/agent">suzhe.ai/agent</a> · <a href="https://suzhe-ai-docs.readthedocs.io/en/latest/sol-retirement-claude56-astra-video-seo/">ReadTheDocs Mirror</a></footer>
+</body>
+</html>
