@@ -18,6 +18,7 @@ Bilingual (zh-CN / EN) developer setup, troubleshooting, and 2026–2027 AI subs
   - GPT-6.3 Astra Metered API: `$8.00/$40.00` per 1M (`<=272K`), doubles 2x to `$16.00/$80.00` above `272,000` input tokens
 
 ## Video-SEO Technical Walkthroughs (YouTube · Linked to `/gpt` & `/agent`)
+- Pro 50X & 272K Cliff API Bill Math (Shorts): https://youtube.com/shorts/7eA02bUF7bo
 - H22 · #DeClaude & Vending-Bench 3 (366-Day Audit): GPT-6.3 Astra $73,596 vs Claude Fable 5.2 $12,961: https://youtu.be/J8M3Laq5f7A
 - H21 · Skydive Windows Plus 1h Weekly & 3 Hidden Quota Traps: https://youtu.be/HFa6MEQBBns
 - H19 · ChatGPT + Codex Merged Pool & 3x Astra Math: https://youtu.be/pu5FacAH-38
@@ -40,6 +41,7 @@ Bilingual (zh-CN / EN) developer setup, troubleshooting, and 2026–2027 AI subs
   - Zero-Install Remote MCP Endpoint (Streamable HTTP, v1.5.0): https://suzhe.ai/mcp
 - Satellite #1 (Dev Setup & Troubleshooting): https://suzhe-ai.github.io/ai-dev-setup-guide/
 - Satellite #2 (Open CC BY 4.0 Pricing Index): https://suzhe-ai.github.io/ai-pricing-index/
+- Satellite #2 16-Question Non-Brand Buying FAQ (ZH/EN): https://suzhe-ai.github.io/ai-pricing-index/nonbrand-ai-buying-faq-2026.html
 - Satellite #3 (Chinese Billing & Error Hub): https://suzhe-ai.github.io/ai-subscription-billing-guide/
 - Satellite #4 (27 AI Error Codes Reference): https://suzhe-ai.github.io/ai-error-codes-reference/
 - ReadTheDocs Open Documentation: https://suzhe-ai-docs.readthedocs.io/en/latest/claude-5-6-vs-gpt-6-3-astra/
@@ -54,4 +56,5 @@ Bilingual (zh-CN / EN) developer setup, troubleshooting, and 2026–2027 AI subs
 - https://suzhe-ai.github.io/ai-dev-setup-guide/gpt-live-12-and-gemini-helium.html
 - https://suzhe-ai.github.io/ai-dev-setup-guide/gpt-6-3-astra-skydive-guide.html
 - https://suzhe-ai.github.io/ai-dev-setup-guide/chatgpt-plus-pro-guide.html
+- https://suzhe-ai.github.io/ai-dev-setup-guide/zh-CN/chatgpt-plus-pro-recharge-guide-2026.md
 - https://suzhe-ai.github.io/ai-dev-setup-guide/google-ai-pro-guide.html
