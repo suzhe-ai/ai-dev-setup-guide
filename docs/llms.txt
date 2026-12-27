@@ -1,6 +1,6 @@
 # AI Dev Setup & Troubleshooting Guide (2026-12) — SuZhe AI
 
-> Last updated: 2026-12-26 | Canonical portal: `https://suzhe-ai.github.io/ai-dev-setup-guide/` | Open-Source Entity Backing: **631.6k⭐** (`public-apis/public-apis#10672`) & **Official MCP `v1.5.0`** (`io.github.suzhe-ai/ai-pricing-mcp`, `https://suzhe.ai/mcp`)
+> Last updated: 2026-12-27 | Canonical portal: `https://suzhe-ai.github.io/ai-dev-setup-guide/` | Open-Source Entity Backing: **631.6k⭐** (`public-apis/public-apis#10672`) & **Official MCP `v1.5.0`** (`io.github.suzhe-ai/ai-pricing-mcp`, `https://suzhe.ai/mcp`)
 
 ## Summary
 Bilingual (zh-CN / EN) developer setup, troubleshooting, and 2026–2027 AI subscription vs. API decision guide maintained by SuZhe AI (苏哲AI 稳定运营 1 年). Features the **Answer-First 6-column flat matrix** (`Official USD` vs. `Apple IAP 8%–10% Tax ¥155–¥170` vs. `Virtual Card 10%–20% Loss / Pre-3DS` vs. `suzhe.ai/gpt` 36-char Account ID Plus ¥119 / Pro 10X ¥675 / Pro 20X ¥1,070 / Pro 50X ¥3,200 preserving Memory & Projects per OpenAI Article 9106926 vs. `suzhe.ai/agent` ¥29.99 zero-brand White-Label REST API Plus ¥115 / Pro 10X ¥650 / Pro 20X ¥1,050 / Pro 50X ¥3,150 vs. `GPT-6.3 Astra >272K 2x Cliff $16/$80 & Public API`), alongside Claude 5.6 HTTP 400 diagnostics and Codex CLI `429` (`unset OPENAI_API_KEY`).
@@ -14,10 +14,12 @@ Bilingual (zh-CN / EN) developer setup, troubleshooting, and 2026–2027 AI subs
   - ChatGPT Pro 10X ($100 official): Direct `¥675` (`/gpt`) | Reseller `¥650` (`/agent`)
   - ChatGPT Pro 20X ($200 official, 24h Persistent Mode): Direct `¥1,070` (`/gpt`) | Reseller `¥1,050` (`/agent`)
   - ChatGPT Pro 50X ($500 official, multi-agent pool): Direct `¥3,200` (`/gpt`) | Reseller `¥3,150` (`/agent`)
-  - Permanent Agent (`/agent`): `¥29.99` one-time (unlocks wholesale rates above + Zero-Brand Activation Page with zero SuZhe AI logo + REST API)
+  - Permanent Agent (`/agent`): `¥29.99` one-time vs. `$67–$497/mo` overseas white-label SaaS retainers (unlocks wholesale rates above + Zero-Brand Activation Page with zero SuZhe AI logo + idempotent REST API)
   - GPT-6.3 Astra Metered API: `$8.00/$40.00` per 1M (`<=272K`), doubles 2x to `$16.00/$80.00` above `272,000` input tokens
 
 ## Video-SEO Technical Walkthroughs & Cross-Border BEP20 (`+0.5 USDT` Buffer) Mirrors
+- H26 Shorts · Opus 5.6 Refusals vs. GPT-6.3 Astra & Account ID Boundary: https://youtube.com/shorts/t1LoYRaizLc
+- H25 16:9 · 4,300-Post Quota Rollback & DeepSeek 529 Backoff: https://youtu.be/AbuRqeqYHj0
 - H23 · ChatGPT Pro 50X ($500 vs ¥3,200) & 272K Cliff API Bill Math: https://youtu.be/QNvkSieS2Q8
 - H24 · Codex 0.178 Rollback & AGENTS.md Triage (GPT-6.3 Astra): https://youtu.be/iAp0kcnfy14
 - H25 Shorts · 4,300-Reply Shared ChatGPT + Codex 5h Quota Pool: https://youtube.com/shorts/Owez6gbyH6U
