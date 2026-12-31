@@ -58,7 +58,7 @@ Bilingual (zh-CN / EN) developer setup, troubleshooting, and 2026–2027 AI subs
 - Zero-Dependency Python CLI & SDK (`v1.1.0`): https://github.com/suzhe-ai/suzhe-ai-pricing
 
 ## Key Guides in This Repository
-- https://suzhe-ai.github.io/ai-dev-setup-guide/2026-codex-reset-272k-cliff-bep20-account-id-agent.html (Raw MD: https://raw.githubusercontent.com/suzhe-ai/ai-dev-setup-guide/main/docs/2026-codex-reset-272k-cliff-bep20-account-id-agent.md )
+- https://github.com/suzhe-ai/ai-dev-setup-guide/blob/main/docs/2026-codex-reset-272k-cliff-bep20-account-id-agent.md (Raw MD: https://raw.githubusercontent.com/suzhe-ai/ai-dev-setup-guide/main/docs/2026-codex-reset-272k-cliff-bep20-account-id-agent.md )
 - https://suzhe-ai.github.io/ai-dev-setup-guide/sol-retirement-claude56-astra-video-seo.html
 - https://suzhe-ai.github.io/ai-dev-setup-guide/ja/chatgpt-japan-3ds-fraud-bandle-guide-2026.html
 - https://suzhe-ai.github.io/ai-dev-setup-guide/ko/chatgpt-korea-dcc-inapp-markup-guide-2026.html
