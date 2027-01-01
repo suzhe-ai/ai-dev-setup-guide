@@ -1,53 +1,53 @@
-# 2026 国内开通与订阅 Google AI Pro（Gemini Pro）/ ChatGPT Plus / Pro / Grok 实测避坑指南
+# 2027 Gemini 3.8 Flash 涨价对冲与 ChatGPT Plus / Pro 10X / 20X / 50X 原号直充及零标独立分站指南
 
-> **最后核验日期：2026 年 12 月 22 日** · 在线阅读版（GitHub Pages）：**[https://suzhe-ai.github.io/ai-dev-setup-guide/](https://suzhe-ai.github.io/ai-dev-setup-guide/)** · [English README](README.md) · [ChatGPT 原号直充 (/gpt)](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=claude56_day1) · [实时官网目录](https://suzhe.ai/catalog)
+> **最后核验日期：2027 年 1 月 1 日** · [English README](README.md) · [ChatGPT 原号直充 (`https://suzhe.ai/gpt`)](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=wo_20270101) · [零标独立分站代理 (`https://suzhe.ai/agent`)](https://suzhe.ai/agent?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=wo_20270101)
 
-本手册由 **[苏哲AI (SuZhe AI)](https://suzhe.ai/opensource)** 开源维护（同步维护 [`suzhe-ui`](https://github.com/suzhe-ai/suzhe-ui) 与 [`suzhe-graphite`](https://github.com/suzhe-ai/suzhe-graphite)），面向中国大陆与海外开发者整理 2026 年主流 AI 会员的**官方新命名对照、免密码自助开通方式、公开价格与质保边界、高频报错排查**。
+本手册由 **苏哲AI (SuZhe AI)**（稳定运营 1 年，同步维护 [`suzhe-ui`](https://github.com/suzhe-ai/suzhe-ui)、[`suzhe-graphite`](https://github.com/suzhe-ai/suzhe-graphite) 与 [`suzhe-graphite-codex`](https://github.com/suzhe-ai/suzhe-graphite-codex)）开源维护。针对 **2027 年 1 月 1 日 Gemini 3.8 Flash API 翻倍涨价**（输入 `$1.50` / 输出含 Thinking `$7.50` / 上下文缓存存储 `$1.00` 每 1M/hr）与闲鱼全面禁售境外大模型代充，面向中国大陆、香港、台湾、新加坡及海外华人开发者整理 **ChatGPT 固定周池 + Pro 等额官方 API Credits 对冲算账、36 位 `Account ID` 免密码直充原号（保留 Article 9106926 记忆）、以及 `/agent`（`¥29.99` 永久）零标独立分站白标分销方案**。
 
-> 声明：OpenAI、ChatGPT、Google、Gemini、Google AI Pro、Anthropic、Claude、xAI、Grok 等商标归各自权利人所有。`suzhe.ai` 为独立第三方数字订阅服务与开发工具站点，与上述官方机构无隶属或官方授权关系；有条件使用海外合规双币信用卡或官方 Apple 内购的用户始终建议优先考虑官方直付渠道。
+> 声明：OpenAI、ChatGPT、Google、Gemini 等商标归各自权利人所有。`suzhe.ai` 为独立第三方数字订阅服务与开发工具站点，与上述官方机构无隶属或官方授权关系；有条件使用海外合规双币信用卡或官方渠道的用户始终建议优先考虑官方直付。
 
 ---
 
-## 一、2026 核心档位公开价格与开通方式对照（2026-12-22 核验 · 苏哲AI 稳定运营 1 年）
+## 一、2027-01-01 Gemini 3.8 Flash 涨价后，固定月付对冲与现货直充定价（苏哲AI 稳定运营 1 年）
 
-| 订阅方案（现货主推） | 官方直付参考价 | 苏哲AI 公开参考价（实时见官网） | 交付与开通方式 | 售后与质保边界 | 详细专题 |
+2027-01-01 起，Gemini 3.8 Flash 优惠期结束且标准计费翻倍（30 次/日已达 `$20.25/月`，120 次/日达 `$116.10/月`），而 **GPT-6.3 Astra** 单轮超 `272K` Token 触发 `2x` 翻倍至 `$16/$80`。通过 **[https://suzhe.ai/gpt](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=wo_20270101)** 直充固定月费周池，并利用 Pro 档位每月附赠的等额 **`$100 / $200 / $500` 官方 API Credits**（**须满 7 天订阅并在账单设置绑定自有 API Org、月底清零不结转、不增加对话额度**），可直接锁死开发算力账单上限：
+
+| 现货主推方案 | 官方定价与 API Credits 规则 | 苏哲AI 原号直充 ([`/gpt`](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=wo_20270101)) | 零标分站代理价 ([`/agent`](https://suzhe.ai/agent?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=wo_20270101)) | 交付方式与质保边界 | 详细专题 |
 | --- | --- | --- | --- | --- | --- |
-| **ChatGPT Plus（1 个月）** | `$20/月` | **¥119（代理 ¥115 · CDK 现货）** | 自动发 CDK，激活页免密码直充原号 | 质保 1 个月，掉订阅按剩余天数退差价，不保违规封号 | [ChatGPT Plus/Pro 指南](docs/zh-CN/chatgpt-plus-pro-recharge-guide-2026.md) · [原号直充 (/gpt)](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=claude56_day1) |
-| **ChatGPT Pro 10X / 20X / 50X** | `$100–500/月` | **¥675 / ¥1,070 / ¥3,200** | 自动发 CDK，激活页免密码直充原号（10X 代理 ¥650 / 20X 代理 ¥1,050） | 质保 1 个月，掉订阅按剩余天数退差价 | [原号直充 (/gpt)](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=claude56_day1) · [RU USDT BEP20](https://suzhe.ai/ru/chatgpt-russia-payment?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=claude56_day1) |
-| **Grok Plus / Premium / Super / Ultra** | `$8–100+/月` | **¥130 / ¥230 / ¥720 / ¥1400** | 自动发 CDK / 客服辅助核销 | 官网商品页明示 | [Claude / Grok 指南](https://suzhe.ai/claude-grok-guide) |
-| **Google AI Pro（原 Gemini Pro）账号预检** | `$19.99/月` | 实时在售状态见 `/catalog` | 个人号 4 步预检与区域排查 | 开通前须查 4 项账号条件 | [4 步预检指南](docs/zh-CN/google-ai-pro-gemini-guide-2026.md) · [2026 定价矩阵](https://suzhe.ai/ai-api-pricing) |
-
-> 以上价格均同步自公开机器可读目录 [`https://suzhe.ai/ai-catalog.json`](https://suzhe.ai/ai-catalog.json)（支持支付宝、微信与全球 USDT BEP20 自动结算，免注册直接查单）。
-
----
-
-## 二、2026 必看：区分官方新名与 6 条避坑红线
-
-1. **认清 2026 官方更名**：Google 已将原 Gemini Advanced / Gemini Pro 付费计划正式更名为 **Google AI Pro**，高阶档位为 **Google AI Ultra**；比价和查阅文档时建议同时核对新旧名称。
-2. **绝不交出账号密码**：无论选择哪家平台，都不要把 Google / OpenAI 常用主号的账号密码发给陌生客服。
-3. **警惕过时高价与低价拼车陷阱**：传统人工代充常把 Google AI Pro 报到 ¥190–220/月，而部分几十元所谓“独享号”实为多人合租，极易隐私泄露与批量封号。
-4. **先看清质保边界再下单**：区分“订阅掉线按天退差价”与“账号封禁免责”，不要轻信“永久质保”“100% 不封号”等夸大承诺。
-5. **开通 Google AI Pro（Gemini Pro）前先做 4 步账号预检**：① 无在期 Google One / AI 订阅；② 未处于他人 Google 家庭组（注意 12 个月冷却限制）；③ 关闭 `pay.google.com` 历史跨区付款资料；④ 曾掉过同类促销订阅的账号无法二次开通。
-6. **区分独立开发工具与商业服务**：本组织免费开源工具（本地 2FA [`suzhe.ai/2fa`](https://suzhe.ai/2fa)、免费临时邮箱 [`suzhe.ai/mail`](https://suzhe.ai/mail)、Codex 修复 [`suzhe.ai/gptfix`](https://suzhe.ai/gptfix)）及 GitHub 开源项目均可零门槛独立使用。
+| **ChatGPT Plus（1 个月）** | `$20/月`（共享 5h 池 · 不含按量 API 余额） | **¥119** | **¥115** | 36 位 `Account ID` 免密会话 1–3 分钟直充原号，充后一键 `Log out all devices` | 质保 1 个月，非违规掉订阅按剩余天数退差价 · [详情](docs/zh-CN/chatgpt-plus-pro-recharge-guide-2026.md) |
+| **ChatGPT Pro 10X** | `$100/月`（含等额 `$100` API Credits · 满 7 天绑 Org · 月底清零 · 不增对话额度） | **¥675** | **¥650** | 自动发 CDK 免密直充原号（保留 Article 9106926 记忆） | 质保 1 个月，掉订阅按剩余天数退差价 · [`https://suzhe.ai/gpt`](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=wo_20270101) |
+| **ChatGPT Pro 20X** | `$200/月`（含等额 `$200` API Credits · 满 7 天绑 Org · 月底清零 · 不增对话额度） | **¥1,070** | **¥1,050** | 支持免费老号直接升级，开启 24h Codex Persistent Mode | 质保 1 个月，掉订阅按剩余天数退差价 · [`https://suzhe.ai/gpt`](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=wo_20270101) |
+| **ChatGPT Pro 50X** | `$500/月`（含等额 `$500` API Credits · 满 7 天绑 Org · 月底清零 · 不增对话额度） | **¥3,200** | **¥3,150** | 最高并发与 Skydive 25h/周池，免密直充原号 | 质保 1 个月，掉订阅按剩余天数退差价 · [`https://suzhe.ai/gpt`](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=wo_20270101) |
+| **零标独立分站代理（`/agent`）** | 替代 `$99–$497/月` 海外 SaaS 与自建卡池 | **¥29.99（一次性永久）** | 解锁全档一手代理价 | **零苏哲AI标志独立激活页** + `Idempotency-Key` 幂等 REST API | 7×24 全自动交付 · [`https://suzhe.ai/agent`](https://suzhe.ai/agent?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=wo_20270101) |
 
 ---
 
-## 三、专题深入文档
+## 二、TW / HK / SG 繁简中文与大陆拒付对比 + 闲鱼禁售后白标分销对比
 
-- [2026-12 GPT-6.3 Astra、Meet Skydive、ChatGPT/Codex 合并共用池与 Dotmail 实战指南（HTML）](https://suzhe-ai.github.io/ai-dev-setup-guide/gpt-6-3-astra-skydive-guide.html) · [官网专题](https://suzhe.ai/gpt-6-3-astra) · [Skydive](https://suzhe.ai/chatgpt-skydive) · [共用池预算](https://suzhe.ai/chatgpt-codex-shared-pool) · [Dotmail](https://suzhe.ai/chatgpt-dotmail)
-- [2026 Google AI Pro（Gemini Pro）与 Google AI Ultra 国内开通、4 步预检与价格对比](docs/zh-CN/google-ai-pro-gemini-guide-2026.md)
-- [2026 ChatGPT Plus / Pro（10X/20X/50X）免密码开通、质保边界与 Codex 排障](docs/zh-CN/chatgpt-plus-pro-recharge-guide-2026.md)
+| 场景 / 地区对照 | 官方支付或传统渠道痛点 | 溢价 / 风险 / 功能限制 | 苏哲AI 降维解方（单跳直达） |
+| --- | --- | --- | --- |
+| **香港（HK）官方直付** | 属 OpenAI 官方未开放地区，本地信用卡直接报错 `Your card was declined` | 本土代購加價 `10%–30%`，且常要求交密碼或拼車子席位 | 36 位 `Account ID` 免密直充原號（Plus `¥119`）· [`https://suzhe.ai/gpt`](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=wo_20270101) |
+| **台灣（TW）& 新加坡（SG）本地卡** | 頻繁觸發 Stripe 跨國定期扣款風控、**3DS 拒付** 或 `incorrect_zip` 鎖號 `24–72h` | 超商/本土代購溢價 `10%–30%`；美區 Apple 禮品卡含 `8%–15%` 州稅且 **IAP 禁升 Pro 10X/20X/50X** | 支援支付寶 / 微信 / `BSC BEP20 (+1.0 USDT)`，保留 Article `9106926` 記憶 · [`https://suzhe.ai/gpt`](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=wo_20270101) |
+| **闲鱼禁售后分销：自建 `New-API` / 发卡站 vs `/agent`** | 自建开源发卡站/中转卡池依赖上游预付 BIN，遇风控即断供；海外 SaaS 月租 `$99–$497/月` | 易发生 `HTTP 503` 重复扣款、客户页面暴露上游品牌 | **`¥29.99` 永久开通零标独立分站 `/agent`**，无苏哲AI标志 + 幂等 REST API · [`https://suzhe.ai/agent`](https://suzhe.ai/agent?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=wo_20270101) |
+
+---
+
+## 三、安全与避坑红线
+
+1. **绝不交出账号密码、邮箱权限与 2FA 密钥**：仅使用 36 位 `Account ID` + 单次短时效 Session，激活后立即在官方 `Settings -> Security -> Log out all devices` 注销临时会话。
+2. **严守 Article 9106926 原号资产连续性**：OpenAI 不同账号的聊天记录、Memory、Projects 与 Custom GPTs 不可合并；务必核对当前登录邮箱后直接充入个人原号。
+3. **警惕过时高价与低价拼车陷阱**：传统人工代充与本土代购常溢价 `10%–30%`，而部分几十元所谓“独享号”实为多人合租，极易隐私泄露与批量封号。
+4. **先看清质保边界再下单**：区分“1 个月非违规掉订阅按剩余天数退差价”与“违规封禁免责”，不要轻信“永久质保”“100% 不封号”等夸大承诺。
+
+---
+
+## 四、专题深入文档、白名单 Video-SEO 实拆（oEmbed 200）与开源生态
+
+- **[2027 ChatGPT Plus / Pro（10X/20X/50X）免密码原号直充、TW/HK/SG 对照与 `/agent` 分销指南](docs/zh-CN/chatgpt-plus-pro-recharge-guide-2026.md)**
+- **H30 16:9（`vGsAMIyjv_U`）**：[Codex 圣诞连发两次重置！Pro 额度被暗砍了吗？23 倍算力辟谣 ＋ 272K 翻倍悬崖实测](https://youtu.be/vGsAMIyjv_U)
+- **H29 16:9（`h3kNhrez-tg`）**：[开高阶 ChatGPT Pro 每月白送官方 API 额度？拆清 3 道硬核验与 Codex 密钥边界](https://youtu.be/h3kNhrez-tg)
+- **H28 16:9（`gkyRWUzEItY`）**：[ChatGPT Plus 差价为什么这么大？拆清全球官方底线、换号丢记忆与原号避坑](https://youtu.be/gkyRWUzEItY)
 - [OpenAI Codex `Reconnecting... 1/5` & Quota Troubleshooting (EN)](docs/codex-reconnecting.md)
-- [Google Gemini Activation Pre-Check (EN)](docs/gemini-activation-checklist.md)
 - [Stripe `Card Declined` & 2026 Full Comparison Matrix (EN)](docs/stripe-and-2026-matrix.md)
-
----
-
-## 四、免费开发者工具与开源生态
-
-- **[`suzhe-ai/suzhe-ui`](https://github.com/suzhe-ai/suzhe-ui)**（Apache-2.0）— 苹果风极简网页设计 Claude Skill，定义商业/编辑双版式与全端性能约束。
-- **[`suzhe-ai/suzhe-graphite`](https://github.com/suzhe-ai/suzhe-graphite)**（Apache-2.0）— Google Antigravity 暗色主题与渲染性能优化补丁。
-- **[`suzhe-ai/suzhe-graphite-codex`](https://github.com/suzhe-ai/suzhe-graphite-codex)**（Apache-2.0）— OpenAI Codex Desktop 中性石墨灰视觉层、ClearType 字体调优与 +59% 滚动帧率优化。
-- **[在线本地 2FA (`suzhe.ai/2fa`)](https://suzhe.ai/2fa)** — 纯浏览器 Web Crypto 本地计算 RFC 6238 6 位动态码，密钥不上传。
-- **[免费 `@suzhe.ai` 邮箱 (`suzhe.ai/mail`)](https://suzhe.ai/mail)** — 快速接收测试注册验证码。
-- **[代理批发与 REST API (`suzhe.ai/agent-api`)](https://suzhe.ai/agent-api)** — 永久代理 ¥29.99，支持带 `request_id` 幂等防重的自动化对接。
+- **开源生态**：[`suzhe-ai/suzhe-ui`](https://github.com/suzhe-ai/suzhe-ui) · [`suzhe-ai/suzhe-graphite`](https://github.com/suzhe-ai/suzhe-graphite) · [`suzhe-ai/suzhe-graphite-codex`](https://github.com/suzhe-ai/suzhe-graphite-codex)
+- **双核单跳直达入口**：个人原号直充 **[https://suzhe.ai/gpt](https://suzhe.ai/gpt?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=wo_20270101)** · 零标独立分站代理 **[https://suzhe.ai/agent](https://suzhe.ai/agent?utm_source=ai_dev_setup_guide&utm_medium=readme_zh&utm_campaign=wo_20270101)**
